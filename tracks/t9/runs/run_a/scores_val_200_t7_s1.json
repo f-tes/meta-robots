@@ -1,0 +1,24 @@
+{
+  "harness": "/workspace/meta-robots/tracks/t9/runs/run_a/harness",
+  "split": "val_200_t7_s1",
+  "v2_flags": {
+    "V2_VLM_MODEL": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "V2_REJECT_RADIUS_M": "0.75",
+    "V2_MIN_LANDING_AREA_M2": "2.5",
+    "V2_FIX_DP7_DP8": "1",
+    "V2_USE_WAYPOINT_GRAPH": "0",
+    "V2_VERIFY_BEFORE_STOP": "1",
+    "V2_RUN_NAME": "run_a",
+    "V2_VLM_URL": "http://localhost:8000/v1",
+    "V2_RETIRE_PLACES_RAM": "0",
+    "V2_LANDING_STAIR_GUARD": "1",
+    "V2_USE_VLM_FOR_LLM": "1"
+  },
+  "metrics": {
+    "success": 0.54,
+    "num_episodes": 50,
+    "spl": 0.22030000000000002,
+    "distance_to_goal": 3.50935680963099
+  },
+  "timestamp": "2026-12-17T23:42:12"
+}
