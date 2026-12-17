@@ -39,3 +39,4 @@ outputs/
 # Backup dirs
 runs_backup*/
 runs_erroneous/
+third_party/

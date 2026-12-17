@@ -48,15 +48,20 @@ def _load_directory_harness(harness_dir: str, class_name: str):
 
 def get_harness():
     global _harness, _harness_path
-    # Priority: T8 > T7 > T6 > T5 > T4 > T3 > T2
+    # Priority: T9 > T8 > T7 > T6 > T5 > T4 > T3 > T2
     is_dir = False
+    t9_path = os.environ.get("ASCENT_T9_HARNESS_PATH")
     t8_path = os.environ.get("ASCENT_T8_HARNESS_PATH")
     t7_path = os.environ.get("ASCENT_T7_HARNESS_PATH")
     t6_path = os.environ.get("ASCENT_T6_HARNESS_PATH")
     t5_path = os.environ.get("ASCENT_T5_HARNESS_PATH")
     t4_path = os.environ.get("ASCENT_T4_HARNESS_PATH")
     t3_path = os.environ.get("ASCENT_T3_HARNESS_PATH")
-    if t8_path:
+    if t9_path:
+        path = t9_path
+        class_name = "Track9Harness"
+        is_dir = True
+    elif t8_path:
         path = t8_path
         class_name = "Track8Harness"
         is_dir = True

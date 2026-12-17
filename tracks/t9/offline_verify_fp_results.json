@@ -1,0 +1,761 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "vlm_url": "http://localhost:8000/v1",
+  "video_dir": "/workspace/meta-robots/tracks/t7/runs/candidate_10/val_200_t7_videos",
+  "crop_box_xyxy": [
+    0,
+    56,
+    608,
+    512
+  ],
+  "overall": {
+    "rejected": 26,
+    "accepted": 13,
+    "total": 39,
+    "rejection_rate": 0.6667,
+    "parse_ok": 39,
+    "elapsed_s": 61.19
+  },
+  "by_category": {
+    "couch": {
+      "rejected": 3,
+      "accepted": 10,
+      "total": 13,
+      "rejection_rate": 0.2308
+    },
+    "tv": {
+      "rejected": 12,
+      "accepted": 0,
+      "total": 12,
+      "rejection_rate": 1.0
+    },
+    "bed": {
+      "rejected": 8,
+      "accepted": 0,
+      "total": 8,
+      "rejection_rate": 1.0
+    },
+    "potted_plant": {
+      "rejected": 2,
+      "accepted": 1,
+      "total": 3,
+      "rejection_rate": 0.6667
+    },
+    "chair": {
+      "rejected": 1,
+      "accepted": 1,
+      "total": 2,
+      "rejection_rate": 0.5
+    },
+    "toilet": {
+      "rejected": 0,
+      "accepted": 1,
+      "total": 1,
+      "rejection_rate": 0.0
+    }
+  },
+  "episodes": [
+    {
+      "filename": "scene=4ok3usBNeis-episode=4-goal=tv-success=0.00-spl=0.00-soft_spl=0.10-num_steps=500.00-false_positive.mp4",
+      "scene": "4ok3usBNeis",
+      "episode": 4,
+      "goal": "tv",
+      "steps": 500.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 499,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "framed wall art",
+      "reason": "The object appears to be a framed piece of wall art rather than a television or monitor.",
+      "parse_ok": true,
+      "latency_s": 1.489
+    },
+    {
+      "filename": "scene=4ok3usBNeis-episode=5-goal=tv-success=0.00-spl=0.00-soft_spl=0.64-num_steps=68.00-false_positive.mp4",
+      "scene": "4ok3usBNeis",
+      "episode": 5,
+      "goal": "tv",
+      "steps": 68.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 67,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "dark cabinet",
+      "reason": "The object appears to be a dark cabinet rather than a television due to its shape, color, and lack of features typical of a TV such as a screen or bezel.",
+      "parse_ok": true,
+      "latency_s": 1.44
+    },
+    {
+      "filename": "scene=5cdEh9F2hJL-episode=1-goal=tv-success=0.00-spl=0.00-soft_spl=0.19-num_steps=489.00-false_positive.mp4",
+      "scene": "5cdEh9F2hJL",
+      "episode": 1,
+      "goal": "tv",
+      "steps": 489.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 488,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "fireplace",
+      "reason": "The object in the foreground appears to be a fireplace, not a television. It lacks the distinct rectangular shape, display panel, or bezel typically associated with TVs.",
+      "parse_ok": true,
+      "latency_s": 1.414
+    },
+    {
+      "filename": "scene=5cdEh9F2hJL-episode=4-goal=tv-success=0.00-spl=0.00-soft_spl=0.73-num_steps=111.00-false_positive.mp4",
+      "scene": "5cdEh9F2hJL",
+      "episode": 4,
+      "goal": "tv",
+      "steps": 111.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 110,
+      "verdict": "REJECT",
+      "confidence": 0.95,
+      "what_it_actually_is": "fireplace",
+      "reason": "The object in the foreground is a fireplace, not a television or any other electronic display.",
+      "parse_ok": true,
+      "latency_s": 1.201
+    },
+    {
+      "filename": "scene=5cdEh9F2hJL-episode=6-goal=couch-success=0.00-spl=0.00-soft_spl=0.00-num_steps=25.00-false_positive.mp4",
+      "scene": "5cdEh9F2hJL",
+      "episode": 6,
+      "goal": "couch",
+      "steps": 25.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 24,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object in the foreground appears to be a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.374
+    },
+    {
+      "filename": "scene=5cdEh9F2hJL-episode=8-goal=couch-success=0.00-spl=0.00-soft_spl=0.23-num_steps=47.00-false_positive.mp4",
+      "scene": "5cdEh9F2hJL",
+      "episode": 8,
+      "goal": "couch",
+      "steps": 47.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 46,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "couch",
+      "reason": "The object is a multi-seat upholstered sofa with a continuous multi-seat cushion, suitable for two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.257
+    },
+    {
+      "filename": "scene=6s7QHgap2fW-episode=0-goal=bed-success=0.00-spl=0.00-soft_spl=0.00-num_steps=411.00-false_positive.mp4",
+      "scene": "6s7QHgap2fW",
+      "episode": 0,
+      "goal": "bed",
+      "steps": 411.0,
+      "video_size": [
+        3552,
+        960
+      ],
+      "n_frames": 410,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "Couch",
+      "reason": "The object appears to be a couch rather than a bed due to its shape and lack of visible bedding or sleeping features.",
+      "parse_ok": true,
+      "latency_s": 1.267
+    },
+    {
+      "filename": "scene=6s7QHgap2fW-episode=1-goal=bed-success=0.00-spl=0.00-soft_spl=0.07-num_steps=148.00-false_positive.mp4",
+      "scene": "6s7QHgap2fW",
+      "episode": 1,
+      "goal": "bed",
+      "steps": 148.0,
+      "video_size": [
+        3552,
+        960
+      ],
+      "n_frames": 147,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "couch/sofa",
+      "reason": "The object in the foreground appears to be a couch/sofa based on its shape and the visible cushions, which do not match the criteria for a bed.",
+      "parse_ok": true,
+      "latency_s": 1.43
+    },
+    {
+      "filename": "scene=6s7QHgap2fW-episode=2-goal=couch-success=0.00-spl=0.00-soft_spl=0.00-num_steps=35.00-false_positive.mp4",
+      "scene": "6s7QHgap2fW",
+      "episode": 2,
+      "goal": "couch",
+      "steps": 35.0,
+      "video_size": [
+        3552,
+        960
+      ],
+      "n_frames": 34,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a continuous multi-seat upholstered sofa with a backrest, suitable for two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.227
+    },
+    {
+      "filename": "scene=6s7QHgap2fW-episode=3-goal=tv-success=0.00-spl=0.00-soft_spl=0.16-num_steps=61.00-false_positive.mp4",
+      "scene": "6s7QHgap2fW",
+      "episode": 3,
+      "goal": "tv",
+      "steps": 61.0,
+      "video_size": [
+        3552,
+        960
+      ],
+      "n_frames": 60,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "Framed wall art",
+      "reason": "The object appears to be a framed piece of wall art rather than a television due to its rectangular shape and lack of a TV bezel or stand.",
+      "parse_ok": true,
+      "latency_s": 1.39
+    },
+    {
+      "filename": "scene=6s7QHgap2fW-episode=4-goal=couch-success=0.00-spl=0.00-soft_spl=0.00-num_steps=122.00-false_positive.mp4",
+      "scene": "6s7QHgap2fW",
+      "episode": 4,
+      "goal": "couch",
+      "steps": 122.0,
+      "video_size": [
+        3552,
+        960
+      ],
+      "n_frames": 121,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a continuous multi-seat upholstered sofa with a backrest, suitable for two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.235
+    },
+    {
+      "filename": "scene=Dd4bFSTQ8gi-episode=0-goal=couch-success=0.00-spl=0.00-soft_spl=0.11-num_steps=309.00-false_positive.mp4",
+      "scene": "Dd4bFSTQ8gi",
+      "episode": 0,
+      "goal": "couch",
+      "steps": 309.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 308,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.301
+    },
+    {
+      "filename": "scene=Dd4bFSTQ8gi-episode=1-goal=chair-success=0.00-spl=0.00-soft_spl=0.00-num_steps=47.00-false_positive.mp4",
+      "scene": "Dd4bFSTQ8gi",
+      "episode": 1,
+      "goal": "chair",
+      "steps": 47.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 46,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "dining chair",
+      "reason": "The object in the foreground is clearly a single-seat chair with armrests, matching the criteria for a chair.",
+      "parse_ok": true,
+      "latency_s": 1.26
+    },
+    {
+      "filename": "scene=Dd4bFSTQ8gi-episode=2-goal=couch-success=0.00-spl=0.00-soft_spl=0.09-num_steps=252.00-false_positive.mp4",
+      "scene": "Dd4bFSTQ8gi",
+      "episode": 2,
+      "goal": "couch",
+      "steps": 252.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 251,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.277
+    },
+    {
+      "filename": "scene=Dd4bFSTQ8gi-episode=8-goal=couch-success=0.00-spl=0.00-soft_spl=0.18-num_steps=245.00-false_positive.mp4",
+      "scene": "Dd4bFSTQ8gi",
+      "episode": 8,
+      "goal": "couch",
+      "steps": 245.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 244,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.275
+    },
+    {
+      "filename": "scene=Dd4bFSTQ8gi-episode=9-goal=chair-success=0.00-spl=0.00-soft_spl=0.00-num_steps=30.00-false_positive.mp4",
+      "scene": "Dd4bFSTQ8gi",
+      "episode": 9,
+      "goal": "chair",
+      "steps": 30.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 29,
+      "verdict": "REJECT",
+      "confidence": 0.95,
+      "what_it_actually_is": "broken wall structure",
+      "reason": "The object in the foreground appears to be a damaged section of a wall rather than a chair. It lacks the structural integrity and design features typical of a chair.",
+      "parse_ok": true,
+      "latency_s": 1.433
+    },
+    {
+      "filename": "scene=Nfvxx8J5NCo-episode=9-goal=tv-success=0.00-spl=0.00-soft_spl=0.00-num_steps=29.00-false_positive.mp4",
+      "scene": "Nfvxx8J5NCo",
+      "episode": 9,
+      "goal": "tv",
+      "steps": 29.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 28,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "framed wall art",
+      "reason": "The object appears to be a framed piece of wall art rather than a television due to its rectangular shape and lack of any electronic features.",
+      "parse_ok": true,
+      "latency_s": 1.352
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=0-goal=potted_plant-success=0.00-spl=0.00-soft_spl=0.00-num_steps=31.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 0,
+      "goal": "potted_plant",
+      "steps": 31.0,
+      "video_size": [
+        2352,
+        960
+      ],
+      "n_frames": 30,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Potted Plant",
+      "reason": "The object in the foreground is a potted plant with visible leaves and a pot.",
+      "parse_ok": true,
+      "latency_s": 1.177
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=1-goal=potted_plant-success=0.00-spl=0.00-soft_spl=0.00-num_steps=176.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 1,
+      "goal": "potted_plant",
+      "steps": 176.0,
+      "video_size": [
+        2352,
+        960
+      ],
+      "n_frames": 175,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "Decorative centerpiece",
+      "reason": "The object appears to be a decorative centerpiece without foliage, likely made of artificial materials, placed on a dresser.",
+      "parse_ok": true,
+      "latency_s": 1.274
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=3-goal=potted_plant-success=0.00-spl=0.00-soft_spl=0.00-num_steps=84.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 3,
+      "goal": "potted_plant",
+      "steps": 84.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 83,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "Empty bowl on a dresser",
+      "reason": "The object appears to be an empty bowl placed on a dresser, not a potted plant.",
+      "parse_ok": true,
+      "latency_s": 1.244
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=4-goal=toilet-success=0.00-spl=0.00-soft_spl=0.09-num_steps=78.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 4,
+      "goal": "toilet",
+      "steps": 78.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 77,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Toilet",
+      "reason": "The object in the foreground is a white porcelain structure with a flush tank and plumbing, which is characteristic of a toilet.",
+      "parse_ok": true,
+      "latency_s": 1.246
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=6-goal=couch-success=0.00-spl=0.00-soft_spl=0.48-num_steps=123.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 6,
+      "goal": "couch",
+      "steps": 123.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 122,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "couch",
+      "reason": "The object appears to be a multi-seat upholstered sofa with a continuous cushion, suitable for seating two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.284
+    },
+    {
+      "filename": "scene=TEEsavR23oF-episode=9-goal=couch-success=0.00-spl=0.00-soft_spl=0.33-num_steps=289.00-false_positive.mp4",
+      "scene": "TEEsavR23oF",
+      "episode": 9,
+      "goal": "couch",
+      "steps": 289.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 288,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "recliner",
+      "reason": "The object appears to be a single-person recliner rather than a multi-seat upholstered couch.",
+      "parse_ok": true,
+      "latency_s": 1.198
+    },
+    {
+      "filename": "scene=XB4GS9ShBRE-episode=3-goal=couch-success=0.00-spl=0.00-soft_spl=0.10-num_steps=37.00-false_positive.mp4",
+      "scene": "XB4GS9ShBRE",
+      "episode": 3,
+      "goal": "couch",
+      "steps": 37.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 36,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "single-person armchair",
+      "reason": "The object appears to be a single-person armchair rather than a multi-seat upholstered sofa or couch.",
+      "parse_ok": true,
+      "latency_s": 1.241
+    },
+    {
+      "filename": "scene=cvZr5TUy5C5-episode=1-goal=tv-success=0.00-spl=0.00-soft_spl=0.00-num_steps=87.00-false_positive.mp4",
+      "scene": "cvZr5TUy5C5",
+      "episode": 1,
+      "goal": "tv",
+      "steps": 87.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 86,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "unidentified object",
+      "reason": "The object appears to be a plain wall or a dark surface without distinct features of a TV such as a bezel, screen, or stand.",
+      "parse_ok": true,
+      "latency_s": 1.354
+    },
+    {
+      "filename": "scene=cvZr5TUy5C5-episode=3-goal=tv-success=0.00-spl=0.00-soft_spl=0.12-num_steps=147.00-false_positive.mp4",
+      "scene": "cvZr5TUy5C5",
+      "episode": 3,
+      "goal": "tv",
+      "steps": 147.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 146,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "dark cabinet",
+      "reason": "The object appears to be a dark cabinet rather than a TV due to its shape and lack of distinct features like a TV bezel or display panel.",
+      "parse_ok": true,
+      "latency_s": 1.341
+    },
+    {
+      "filename": "scene=cvZr5TUy5C5-episode=4-goal=bed-success=0.00-spl=0.00-soft_spl=0.01-num_steps=132.00-false_positive.mp4",
+      "scene": "cvZr5TUy5C5",
+      "episode": 4,
+      "goal": "bed",
+      "steps": 132.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 131,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "couch/sofa",
+      "reason": "The object appears to be a couch/sofa rather than a bed due to its shape and lack of visible bedding or sleeping features.",
+      "parse_ok": true,
+      "latency_s": 1.375
+    },
+    {
+      "filename": "scene=cvZr5TUy5C5-episode=6-goal=tv-success=0.00-spl=0.00-soft_spl=0.00-num_steps=286.00-false_positive.mp4",
+      "scene": "cvZr5TUy5C5",
+      "episode": 6,
+      "goal": "tv",
+      "steps": 286.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 285,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "Framed wall art",
+      "reason": "The object appears to be a framed piece of wall art rather than a television due to its decorative design and lack of a distinct display panel or bezel.",
+      "parse_ok": true,
+      "latency_s": 1.427
+    },
+    {
+      "filename": "scene=cvZr5TUy5C5-episode=8-goal=bed-success=0.00-spl=0.00-soft_spl=0.47-num_steps=34.00-false_positive.mp4",
+      "scene": "cvZr5TUy5C5",
+      "episode": 8,
+      "goal": "bed",
+      "steps": 34.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 33,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "rug",
+      "reason": "The object in the foreground is a rug, not a bed. It lacks a visible mattress, bed frame, bedding, or sleeping pillows.",
+      "parse_ok": true,
+      "latency_s": 1.307
+    },
+    {
+      "filename": "scene=mv2HUxq3B53-episode=2-goal=couch-success=0.00-spl=0.00-soft_spl=0.09-num_steps=165.00-false_positive.mp4",
+      "scene": "mv2HUxq3B53",
+      "episode": 2,
+      "goal": "couch",
+      "steps": 165.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 164,
+      "verdict": "REJECT",
+      "confidence": 0.7,
+      "what_it_actually_is": "Couch",
+      "reason": "The object appears to be a single-person armchair rather than a multi-seat upholstered sofa.",
+      "parse_ok": true,
+      "latency_s": 1.192
+    },
+    {
+      "filename": "scene=p53SfW6mjZe-episode=8-goal=bed-success=0.00-spl=0.00-soft_spl=0.08-num_steps=479.00-false_positive.mp4",
+      "scene": "p53SfW6mjZe",
+      "episode": 8,
+      "goal": "bed",
+      "steps": 479.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 478,
+      "verdict": "REJECT",
+      "confidence": 0.95,
+      "what_it_actually_is": "staircase",
+      "reason": "The object in the foreground is a staircase, not a bed. It lacks a visible mattress, bed frame, bedding, or sleeping pillows.",
+      "parse_ok": true,
+      "latency_s": 1.354
+    },
+    {
+      "filename": "scene=q3zU7Yy5E5s-episode=1-goal=couch-success=0.00-spl=0.00-soft_spl=0.31-num_steps=224.00-false_positive.mp4",
+      "scene": "q3zU7Yy5E5s",
+      "episode": 1,
+      "goal": "couch",
+      "steps": 224.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 223,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Couch",
+      "reason": "The object is a continuous multi-seat upholstered sofa with a backrest, suitable for two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.239
+    },
+    {
+      "filename": "scene=wcojb4TFT35-episode=1-goal=tv-success=0.00-spl=0.00-soft_spl=0.31-num_steps=123.00-false_positive.mp4",
+      "scene": "wcojb4TFT35",
+      "episode": 1,
+      "goal": "tv",
+      "steps": 123.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 122,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "framed wall art",
+      "reason": "The object appears to be a framed piece of wall art rather than a functional television due to its lack of a screen and bezel.",
+      "parse_ok": true,
+      "latency_s": 1.366
+    },
+    {
+      "filename": "scene=ziup5kvtCCR-episode=0-goal=couch-success=0.00-spl=0.00-soft_spl=0.31-num_steps=262.00-false_positive.mp4",
+      "scene": "ziup5kvtCCR",
+      "episode": 0,
+      "goal": "couch",
+      "steps": 262.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 261,
+      "verdict": "ACCEPT",
+      "confidence": 0.95,
+      "what_it_actually_is": "couch",
+      "reason": "The object is a continuous multi-seat upholstered sofa with a backrest, suitable for two or more people.",
+      "parse_ok": true,
+      "latency_s": 1.25
+    },
+    {
+      "filename": "scene=zt1RVoi7PcG-episode=0-goal=bed-success=0.00-spl=0.00-soft_spl=0.00-num_steps=296.00-false_positive.mp4",
+      "scene": "zt1RVoi7PcG",
+      "episode": 0,
+      "goal": "bed",
+      "steps": 296.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 295,
+      "verdict": "REJECT",
+      "confidence": 0.7,
+      "what_it_actually_is": "Bed",
+      "reason": "The object appears to be a bed based on the visible mattress and bedding, but the image quality and angle make it difficult to confirm all elements of a bed, such as the bed frame or headboard.",
+      "parse_ok": true,
+      "latency_s": 1.515
+    },
+    {
+      "filename": "scene=zt1RVoi7PcG-episode=2-goal=bed-success=0.00-spl=0.00-soft_spl=0.00-num_steps=126.00-false_positive.mp4",
+      "scene": "zt1RVoi7PcG",
+      "episode": 2,
+      "goal": "bed",
+      "steps": 126.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 125,
+      "verdict": "REJECT",
+      "confidence": 0.95,
+      "what_it_actually_is": "Window blinds",
+      "reason": "The object in the foreground is window blinds, not a bed. It does not have a visible mattress, bed frame, bedding, or sleeping pillows.",
+      "parse_ok": true,
+      "latency_s": 1.389
+    },
+    {
+      "filename": "scene=zt1RVoi7PcG-episode=3-goal=bed-success=0.00-spl=0.00-soft_spl=0.02-num_steps=187.00-false_positive.mp4",
+      "scene": "zt1RVoi7PcG",
+      "episode": 3,
+      "goal": "bed",
+      "steps": 187.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 186,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "bench",
+      "reason": "The object appears to be a bench rather than a bed due to its structure and lack of features typical of a bed such as a mattress, headboard, or bedding.",
+      "parse_ok": true,
+      "latency_s": 1.4
+    },
+    {
+      "filename": "scene=zt1RVoi7PcG-episode=5-goal=tv-success=0.00-spl=0.00-soft_spl=0.46-num_steps=76.00-false_positive.mp4",
+      "scene": "zt1RVoi7PcG",
+      "episode": 5,
+      "goal": "tv",
+      "steps": 76.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 75,
+      "verdict": "REJECT",
+      "confidence": 0.8,
+      "what_it_actually_is": "furniture",
+      "reason": "The object appears to be a piece of furniture rather than a television due to its shape and context within the room.",
+      "parse_ok": true,
+      "latency_s": 1.247
+    },
+    {
+      "filename": "scene=zt1RVoi7PcG-episode=7-goal=tv-success=0.00-spl=0.00-soft_spl=0.00-num_steps=24.00-false_positive.mp4",
+      "scene": "zt1RVoi7PcG",
+      "episode": 7,
+      "goal": "tv",
+      "steps": 24.0,
+      "video_size": [
+        2560,
+        960
+      ],
+      "n_frames": 23,
+      "verdict": "REJECT",
+      "confidence": 0.9,
+      "what_it_actually_is": "mirror",
+      "reason": "The object appears to be a mirror due to its reflective surface and lack of a distinct TV bezel or screen.",
+      "parse_ok": true,
+      "latency_s": 1.241
+    }
+  ]
+}
