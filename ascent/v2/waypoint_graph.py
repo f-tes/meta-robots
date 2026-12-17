@@ -372,7 +372,10 @@ class UnifiedWaypointGraph:
         objects = [n for n in self.object_nodes.get(floor_idx, []) if not n.visited]
         portals = list(self.portal_nodes.get(floor_idx, []))
 
-        # Keep most informative candidates within budget
+        # Prefer meaningful frontiers >= 1.2m away if available (avoids re-picking immediate point)
+        far_frontiers = [n for n in frontiers if float(np.linalg.norm(n.nav_xy - r_xy)) >= 1.2]
+        if far_frontiers:
+            frontiers = far_frontiers
         frontiers.sort(key=lambda n: float(np.linalg.norm(n.nav_xy - r_xy)))
         objects.sort(key=lambda n: (-n.confidence, float(np.linalg.norm(n.nav_xy - r_xy))))
 

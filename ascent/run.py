@@ -2,17 +2,14 @@ import os
 import subprocess
 import sys
 
-_conda_prefix = os.environ.get("CONDA_PREFIX", "/home/teeshan/miniconda3/envs/habitat_clean")
-_torch_lib = subprocess.check_output(
-    [sys.executable, "-c",
-     "import torch, os; print(os.path.join(os.path.dirname(torch.__file__), 'lib'))"],
-    text=True,
-).strip()
+_conda_prefix = os.environ.get("CONDA_PREFIX", sys.prefix)
+import torch  # Load PyTorch BLAS/MKL symbols before habitat_sim's OpenBLAS to prevent orthogonal_ SIGSEGV
+_torch_lib = os.path.join(os.path.dirname(torch.__file__), "lib")
 
 os.environ["__EGL_VENDOR_LIBRARY_FILENAMES"] = "/tmp/10_nvidia_535_288_01.json"
 os.environ["__GLX_VENDOR_LIBRARY_NAME"] = "nvidia"
 os.environ["EGL_PLATFORM"] = "device"
-os.environ["CUDA_VISIBLE_DEVICES"] = "1"
+os.environ["CUDA_VISIBLE_DEVICES"] = os.environ.get("CUDA_VISIBLE_DEVICES", "1")
 os.environ["MAGNUM_GPU_DEVICE"] = "0"
 os.environ["HABITAT_ENV_DEBUG"] = "1"
 os.environ["LD_LIBRARY_PATH"] = (

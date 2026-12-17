@@ -40,3 +40,7 @@ outputs/
 runs_backup*/
 runs_erroneous/
 third_party/
+tracks/t9/runs/*/*_videos/
+tracks/t9/runs/*/tb_*
+tracks/t9/runs/*/stats_*
+*.mp4

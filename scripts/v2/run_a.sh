@@ -3,8 +3,8 @@
 set -euo pipefail
 
 cd /workspace/meta-robots
-SPLIT="${1:-val_30_t7}"
-CANDIDATE="${2:-tracks/t9/runs/candidate_0}"
+SPLIT="${1:-val_200_t7}"
+CANDIDATE="${2:-tracks/t9/runs/run_a}"
 
 export V2_RUN_NAME="run_a"
 export V2_VLM_URL="${V2_VLM_URL:-http://localhost:8000/v1}"
@@ -20,4 +20,5 @@ export V2_RETIRE_PLACES_RAM=0
 
 /venv/habitat_clean/bin/python tracks/t9/scripts/run_eval.py \
   --candidate "${CANDIDATE}" \
-  --split "${SPLIT}"
+  --split "${SPLIT}" \
+  --extra-overrides 'habitat_baselines.eval.video_option=[]' "${@:3}"

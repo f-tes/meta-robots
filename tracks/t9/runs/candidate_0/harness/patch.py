@@ -480,6 +480,7 @@ class PatchMixin:
             _mc_mod.Map_Controller._update_object_map_with_stair_and_person = _v2_update_obj
 
             _orig_best_frontier = _lp_mod.Ascent_LLM_Planner._get_best_frontier_with_llm
+            _som_state = {}  # env -> {"goal": np.ndarray|None, "last_call_step": int, "kind": str}
 
             def _v2_best_frontier(
                 lp_self,
@@ -500,9 +501,11 @@ class PatchMixin:
                 last_frontier_distance=None,
                 frontier_stick_step=None,
             ):
-                if env not in waypoint_graphs:
+                if env not in waypoint_graphs or (num_steps and int(num_steps[env]) <= 1):
                     _reset_ep_state(env)
+                    _som_state[env] = {"goal": None, "last_call_step": -999, "kind": ""}
                 wg = waypoint_graphs[env]
+                st_som = _som_state.setdefault(env, {"goal": None, "last_call_step": -999, "kind": ""})
                 fl = cur_floor_index[env] if cur_floor_index else 0
                 step_n = int(num_steps[env]) if num_steps else 0
                 obs = observations_cache[env]
@@ -517,8 +520,29 @@ class PatchMixin:
                     step=step_n,
                     disabled_frontiers=obstacle_map[env]._disabled_frontiers,
                 )
+
+                # Commit to active SoM waypoint until reached (<0.9m after 5-step cooldown), stuck, disabled, or 15 steps elapsed
+                active_goal = st_som.get("goal")
+                stick = int(frontier_stick_step[env]) if frontier_stick_step else 0
+                steps_since = step_n - st_som.get("last_call_step", -999)
+                if (
+                    active_goal is not None
+                    and tuple(active_goal) not in obstacle_map[env]._disabled_frontiers
+                    and (steps_since < 5 or float(np.linalg.norm(active_goal - robot_xy)) > 0.9)
+                    and steps_since < 15
+                    and stick < 15
+                ):
+                    lp_self._handle_frontier_stick_and_disable(
+                        active_goal, robot_xy, env,
+                        last_frontier_distance or [1], frontier_stick_step or [1], obstacle_map,
+                    )
+                    lp_self._last_frontier[env] = active_goal
+                    lp_self._last_value[env] = 1.0
+                    return active_goal, 1.0
+
                 candidates = wg.get_candidate_nodes(fl, robot_xy, max_nodes=cfg.som_max_nodes)
                 if len(candidates) <= 1:
+                    st_som["goal"] = None
                     return _orig_best_frontier(
                         lp_self, observations_cache, obstacle_map, value_map, object_map,
                         obstacle_map_list, value_map_list, object_map_list, frontiers,
@@ -558,9 +582,14 @@ class PatchMixin:
 
                 lp_self.vlm_response[env] = f"SoM [{chosen_idx + 1}] {chosen.kind}:{chosen.label} — {reason}"
                 if chosen.kind == "portal":
+                    st_som["goal"] = None
+                    st_som["last_call_step"] = step_n
                     direction = chosen.meta.get("direction", "up")
                     return chosen.nav_xy, (-100 if direction == "up" else -200)
 
+                st_som["goal"] = chosen.nav_xy.copy()
+                st_som["last_call_step"] = step_n
+                st_som["kind"] = chosen.kind
                 lp_self._handle_frontier_stick_and_disable(
                     chosen.nav_xy, robot_xy, env,
                     last_frontier_distance or [1], frontier_stick_step or [1], obstacle_map,
