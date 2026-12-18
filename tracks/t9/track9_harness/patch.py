@@ -55,10 +55,12 @@ class PatchMixin:
         _N_EARLY_STAIR_DISABLE = 10
         _PASSIVE_STAIR_HYSTERESIS = 350
         _ep_state = {}
+        _best_det_cache = {}  # env -> {"rgb", "bbox", "conf", "step"}
 
         def _reset_ep_state(env):
             _ep_state[env] = {"rescues": 0, "floor_init_done": set()}
             _gcts_streak[env] = 0
+            _best_det_cache[env] = None
             fp_registry.reset(env)
             waypoint_graphs[env] = UnifiedWaypointGraph(
                 dedup_radius_m=cfg.object_dedup_radius_m,
@@ -344,6 +346,36 @@ class PatchMixin:
 
             _opcm_mod.ObjectPointCloudMap.update_map = _v2_opcm_update
 
+            # Cache the best detection frame (rgb, bbox, conf, step) during approach so
+            # VerifyBeforeStop never runs blind when the target leaves FOV at dist <= 0.6m
+            # (e.g., wall-mounted TV above fireplace, close-up toilet/chair).
+            _orig_update_obj_det = _mc_mod.Map_Controller._update_object_map_with_stair_and_person
+
+            def _v2_cache_best_det(mc_self, height, width, observations_cache, non_coco_caption, num_steps, try_to_navigate):
+                _orig_update_obj_det(mc_self, height, width, observations_cache, non_coco_caption, num_steps, try_to_navigate)
+                for env in range(mc_self._num_envs):
+                    td = mc_self.target_detection_list[env]
+                    if td is None or not hasattr(td, "boxes") or len(td.boxes) == 0:
+                        continue
+                    rgb_cur = observations_cache[env].get("rgb")
+                    if rgb_cur is None:
+                        continue
+                    best_i = int(np.argmax(td.logits)) if len(td.logits) > 0 else 0
+                    conf = float(td.logits[best_i]) if len(td.logits) > 0 else 0.0
+                    bbox = tuple(float(x) for x in td.boxes[best_i])
+                    step_n = int(num_steps[env])
+                    prev = _best_det_cache.get(env)
+                    # Update on first detection, higher/comparable confidence as agent approaches, or stale cache
+                    if prev is None or conf >= prev["conf"] - 0.05 or (step_n - prev["step"]) > 35:
+                        _best_det_cache[env] = {
+                            "rgb": rgb_cur.copy(),
+                            "bbox": bbox,
+                            "conf": conf,
+                            "step": step_n,
+                        }
+
+            _mc_mod.Map_Controller._update_object_map_with_stair_and_person = _v2_cache_best_det
+
             _orig_navigate = _ap_mod.Ascent_Policy._navigate
 
             def _v2_navigate(policy_self, observations, goal, stop=False, env=0, ori_masks=None, stop_radius=0.9):
@@ -370,17 +402,26 @@ class PatchMixin:
                 if rgb is None:
                     return action
 
-                # Grab best current detection bbox if visible on this frame
+                # Prefer live bbox on stop frame; fall back to cached best-detection (rgb, bbox)
+                # so we never verify a blind 0.6m close-up where the target has left the camera FOV.
+                verify_rgb = rgb
                 bbox = None
+                verify_source = "live_no_bbox"
                 td = mc.target_detection_list[env]
                 if td is not None and hasattr(td, "boxes") and len(td.boxes) > 0:
                     best_i = int(np.argmax(td.logits)) if len(td.logits) > 0 else 0
                     bbox = tuple(float(x) for x in td.boxes[best_i])
+                    verify_source = "live_bbox"
+                elif _best_det_cache.get(env) is not None:
+                    cached = _best_det_cache[env]
+                    verify_rgb = cached["rgb"]
+                    bbox = cached["bbox"]
+                    verify_source = f"cached_bbox_step{cached['step']}"
 
-                res = verifier.verify(rgb=rgb, target_category=target_key, bbox=bbox)
+                res = verifier.verify(rgb=verify_rgb, target_category=target_key, bbox=bbox)
                 print(
                     f"[V2_VERIFY_STOP] env={env} step={policy_self._num_steps[env]} "
-                    f"target={target_key} verdict={res.verdict} conf={res.confidence:.2f} "
+                    f"target={target_key} source={verify_source} verdict={res.verdict} conf={res.confidence:.2f} "
                     f"saw={res.what_it_actually_is!r} reason={res.reason!r}"
                 )
                 self._write_telemetry({
@@ -389,6 +430,7 @@ class PatchMixin:
                     "env": env,
                     "step": int(policy_self._num_steps[env]),
                     "target": target_key,
+                    "source": verify_source,
                     "verdict": res.verdict,
                     "conf": round(res.confidence, 3),
                     "saw": res.what_it_actually_is,
@@ -399,7 +441,8 @@ class PatchMixin:
                 if res.accepted:
                     return action
 
-                # REJECT: register 3D sphere (r=0.75m), mask out object map, resume exploring
+                # REJECT: clear detection cache, register 3D sphere (r=0.75m), mask out object map, resume exploring
+                _best_det_cache[env] = None
                 obj_map = mc._object_map[env]
                 pos_3d = np.array([float(goal[0]), float(goal[1]), 0.0], dtype=np.float64)
                 try:

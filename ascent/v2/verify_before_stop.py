@@ -359,10 +359,11 @@ class VerifyBeforeStop:
             f"{focus_clause}\n\n"
             f"CONTRASTIVE VERIFICATION RULE:\n{rule}\n\n"
             "Instructions:\n"
-            "1. First identify what the main foreground / boxed object actually is.\n"
-            f"2. Decide whether it strictly satisfies the rule for '{norm_cat}'.\n"
-            "3. Be conservative against false positives: if the object is ambiguous, heavily occluded, "
-            "or matches any REJECT confuser above, output REJECT.\n\n"
+            "1. First identify what the main boxed/foreground object actually is.\n"
+            f"2. Decide whether it satisfies the rule for '{norm_cat}'.\n"
+            "3. Note that 3D-scanned indoor meshes can look slightly noisy, partially occluded, or have "
+            "slipcovers/blankets/throws: ACCEPT if the object reasonably matches the target category, "
+            "and REJECT if it clearly belongs to a different object category or matches any listed REJECT confuser.\n\n"
             "Respond ONLY with valid JSON:\n"
             '{"verdict": "ACCEPT" or "REJECT", '
             '"what_it_actually_is": "<short object name>", '
