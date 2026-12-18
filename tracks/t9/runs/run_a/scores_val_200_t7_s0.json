@@ -15,10 +15,10 @@
     "V2_USE_VLM_FOR_LLM": "1"
   },
   "metrics": {
-    "success": 0.62,
+    "success": 0.7,
     "num_episodes": 50,
-    "spl": 0.23870000000000002,
-    "distance_to_goal": 2.064357577934861
+    "spl": 0.2832,
+    "distance_to_goal": 1.5012657874822617
   },
-  "timestamp": "2026-12-17T22:43:41"
+  "timestamp": "2026-12-18T04:47:54"
 }

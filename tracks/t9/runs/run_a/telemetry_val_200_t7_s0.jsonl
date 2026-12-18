@@ -724,86 +724,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.3091, 0.2269, 0.1652, 0.1584, 0.1348]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.3091, 0.2269, 0.1652, 0.1584, 0.1348]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.3091, 0.2269, 0.1652, 0.1584, 0.1348]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 376, "target": "couch", "verdict": "REJECT", "conf": 0.9, "saw": "bed", "reason": "The object in the foreground appears to be a bed, not a couch, as it has a mattress and bedding, which are characteristic of a bed rather than a couch.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.323, 0.2241, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.323, 0.2241, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3039, 0.2301, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2626, 0.2526, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2626, 0.2526, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2576, 0.2381, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2579, 0.2156, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2579, 0.2156, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2575, 0.2156, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2573, 0.2156, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2984, 0.1983, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.351, 0.1826, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4193, 0.1689, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.506, 0.1652, 0.1584, 0.1572, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6186, 0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.7588, 0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.9283, 0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a couch.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=bed, bedroom, ceiling fan, closet, door, doorway, lead to, room, wall lamp, white (room probability: 6.1%)\nArea 2: room=bedroom, objects=bed, bedroom, lamp, ceiling, ceiling fan, doorway, lead to, pillow, room, wall lamp, white (room probability: 7.5%)\nArea 3: room=bedroom, objects=bed, bedroom, lamp, ceiling, ceiling fan, doorway, lead to, pillow, roo", "response": "```json\n{\"Index\": 2, \"Reason\": \"Area 2 and Area 3 both have the highest room probabilities at 7.5%, which are higher than Area 1's 6.1%. Since both Area 2 and Area 3 are bedrooms, they are more likely to contain a couch compared to the hall in Area 1.\"}\n```", "parsed_index": 2, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1348, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1652, 0.1584, 0.1572, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1689, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1826, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1983, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1983, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2032, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2057, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2055, 0.1652, 0.1584, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2026, 0.1899, 0.1594, 0.1584]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.23, 0.2004, 0.1974, 0.1584, 0.1479]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.212, 0.1903, 0.1584, 0.1449]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2242, 0.182, 0.1584, 0.1529, 0.1193]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2365, 0.2137, 0.1732, 0.1529, 0.1191]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2365, 0.2116, 0.1732, 0.1362, 0.121]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2602, 0.2191, 0.172, 0.1284, 0.1201]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2877, 0.2346, 0.1693, 0.126, 0.1212]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3189, 0.253, 0.1654, 0.1313, 0.1249]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3523, 0.2762, 0.1606, 0.1329, 0.1275]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3853, 0.3032, 0.1897, 0.1552, 0.1337]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3845, 0.2948, 0.1894, 0.1552, 0.1373]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4414, 0.3336, 0.2024, 0.1555, 0.134]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5061, 0.3851, 0.2207, 0.1548, 0.1326]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5701, 0.45, 0.2417, 0.1325, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4445, 0.2417, 0.1325, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.529, 0.2475, 0.1568, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5287, 0.2475, 0.1568, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6003, 0.2355, 0.1665, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3702, 0.2355, 0.1665, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4235, 0.2351, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2351, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2351, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2354, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2354, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2354, 0.1689, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2504, 0.1597, 0.1325]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2643, 0.1325, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2579, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2856, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2929, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3371, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3377, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3947, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4735, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5317, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4743, 0.1045]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6734, 0.1045]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 376, "target": "couch", "source": "cached_bbox_step375", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object in the red box appears to be a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2167, 0.1851, 0.1804, 0.1136]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2167, 0.1851, 0.1805, 0.1134]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2167, 0.1842, 0.1806, 0.1131]}
@@ -1026,7 +947,7 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.4757, 0.288]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.4054, 0.2843]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.4769, 0.3167]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 471, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object in the left panel is a bed with visible mattress, bed frame, headboard, bedding, and pillows, matching the criteria for a bed.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 471, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, headboard, bedding, and pillows, which are characteristic features of a bed.", "has_bbox": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
@@ -1108,69 +1029,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2549, 0.1724, 0.151, 0.0931, 0.0926]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2549, 0.1724, 0.151, 0.0931, 0.0926]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2549, 0.1724, 0.151, 0.0931, 0.0926]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 143, "target": "chair", "verdict": "REJECT", "conf": 0.9, "saw": "bed", "reason": "The main foreground object appears to be a bed, not a chair.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3718, 0.232, 0.1897, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3658, 0.2554, 0.2016, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3596, 0.2554, 0.2016, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3544, 0.2554, 0.2016, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3399, 0.2554, 0.1993, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3865, 0.255, 0.2203, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3849, 0.255, 0.2203, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4208, 0.2642, 0.227, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4202, 0.2642, 0.227, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4206, 0.2642, 0.227, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4841, 0.2557, 0.2516, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4868, 0.2557, 0.2516, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4859, 0.2557, 0.2516, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5682, 0.2833, 0.2426, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6668, 0.3109, 0.2307, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.754, 0.3355, 0.2174, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5418, 0.3355, 0.2174, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5306, 0.3355, 0.2174, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5237, 0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2995, 0.2297, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3069, 0.2314, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3388, 0.217, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.217, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.217, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2282, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2373, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2373, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2601, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2834, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.283, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3247, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3735, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.372, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4461, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.5404, 0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.0931, 0.0926]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 214, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "chair", "reason": "The object in the foreground appears to be a single-seat chair based on its shape and the visible part of the seat.", "has_bbox": false}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 143, "target": "chair", "source": "cached_bbox_step140", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box is a single-seat chair with a cushioned seat and backrest, which matches the criteria for a chair.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4276, 0.4028, 0.2076]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4276, 0.4014, 0.2076]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4889, 0.4757, 0.2235]}
@@ -1219,255 +1078,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2444, 0.2268, 0.1052, 0.1046, 0.1006]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2444, 0.2268, 0.1052, 0.1046, 0.1006]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2444, 0.2212, 0.1052, 0.1046, 0.1006]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 83, "target": "chair", "verdict": "REJECT", "conf": 0.9, "saw": "bed", "reason": "The object in the foreground appears to be a bed rather than a chair due to its size and the presence of bedding.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3829, 0.2262, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2579, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2579, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2579, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2579, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3094, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2855, 0.2444, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2997, 0.2533, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2961, 0.2533, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2958, 0.2533, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3373, 0.2489, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3365, 0.2489, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4065, 0.2594, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4232, 0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4247, 0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4259, 0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4259, 0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4259, 0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2611, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2514, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2382, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2229, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.207, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1915, 0.1052, 0.1046]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2284, 0.1915, 0.1115, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.186, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1791, 0.1122, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1791, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1791, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1791, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1807, 0.1118, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1804, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1804, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1806, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1986, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2195, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2182, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2498, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2913, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3351, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3277, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.329, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.394, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.395, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3583, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.358, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4221, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4225, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4234, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4241, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4241, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4881, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4887, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.489, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.5962, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.5963, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6309, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6317, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6325, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6334, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6513, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.652, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6521, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6521, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6521, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6521, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6521, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6519, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6519, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.652, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6525, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.653, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6546, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.6559, 0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1121, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1111, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1119, 0.1052]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1191, 0.1125]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1688, 0.1152]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1851, 0.1156]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5338, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5338, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5338, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5338, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5338, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5356, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5369, 0.4572, 0.308, 0.2835]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5369, 0.4572, 0.296, 0.2733]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5369, 0.4624, 0.3079, 0.2843]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5581, 0.4969, 0.3514, 0.3181]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5581, 0.4969, 0.346, 0.3139]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6077, 0.5221, 0.403, 0.3476]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5594, 0.5221, 0.403, 0.3476]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5426, 0.5221, 0.403, 0.3476]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4998, 0.4536, 0.437, 0.4214, 0.3402]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5235, 0.4255, 0.3941, 0.3257, 0.2687, 0.2473]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.522, 0.4255, 0.3941, 0.3257, 0.2596, 0.2341]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5803, 0.3828, 0.3403, 0.2904, 0.282, 0.2453]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5783, 0.3828, 0.3403, 0.2904, 0.2807, 0.2453]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6431, 0.3646, 0.3157, 0.3018, 0.2722, 0.2688]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6944, 0.3585, 0.3392, 0.2936, 0.2706, 0.2533]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.489, 0.3585, 0.3392, 0.2936, 0.2706, 0.2533, 0.1919]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5713, 0.3815, 0.3344, 0.2987, 0.2522, 0.2474, 0.2152]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.7001, 0.3815, 0.3344, 0.2987, 0.2522, 0.2474, 0.2147]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3815, 0.3309, 0.2987, 0.2522, 0.2474, 0.2147]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3815, 0.3309, 0.2987, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3815, 0.3309, 0.2987, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3815, 0.3309, 0.2987, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4285, 0.3309, 0.2835, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4258, 0.3309, 0.2775, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4258, 0.3309, 0.2838, 0.2522, 0.2474, 0.2144]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4744, 0.32, 0.2925, 0.2443, 0.228, 0.1944]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5154, 0.3608, 0.2595, 0.235, 0.211, 0.1771]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5116, 0.3608, 0.2595, 0.235, 0.211, 0.1771]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5744, 0.4255, 0.2284, 0.2187, 0.1937, 0.1686]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4255, 0.3902, 0.2284, 0.2187, 0.1937, 0.1686, 0.1067]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5087, 0.4296, 0.2067, 0.2036, 0.1678, 0.1322, 0.1118]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4664, 0.189, 0.1654, 0.1505, 0.1322, 0.1122]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2729, 0.189, 0.1675, 0.1654, 0.1505, 0.1322, 0.1119]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3163, 0.2264, 0.2043, 0.1722, 0.1505, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3518, 0.2421, 0.219, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4032, 0.2556, 0.2338, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4754, 0.2652, 0.2476, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4733, 0.2652, 0.2476, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5539, 0.2919, 0.2412, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5905, 0.3171, 0.2317, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.589, 0.3171, 0.2317, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6406, 0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6246, 0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6227, 0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6231, 0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6185, 0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.6777, 0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.584, 0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5323, 0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3284, 0.2204, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2337, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2336, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2336, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.239, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2431, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2431, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2431, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3133, 0.2431, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3181, 0.2388, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3181, 0.2388, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2985, 0.2445, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2445, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2445, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2445, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2663, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2886, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.283, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3208, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3427, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3422, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4015, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4769, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5681, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6757, 0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1505, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1505, 0.1322, 0.1189]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 376, "target": "chair", "verdict": "REJECT", "conf": 0.95, "saw": "wall", "reason": "The object in the foreground is a wall, not a chair.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a chair.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=armchair, bed, bedroom, lamp, carpet, chair, doorway, dresser, floor, hardwood, hardwood floor, hassock, lead to, pillow, room, wall lamp, stool, white, wood floor (room probability: 13.8%)\nArea 2: room=bedroom, objects=bed, bedroom, lamp, ceiling, ceiling fan, doorway, nightstand, pillow, room, wall lamp, white (room probability: 21.8%)\nArea 3:", "response": "```json\n{\n  \"Index\": 1,\n  \"Reason\": \"Area 1 explicitly mentions 'chair' as an object and has the highest room probability among the three areas.\"\n}\n```", "parsed_index": 1, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1503, 0.1322, 0.1189]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1707, 0.1503, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1767, 0.1503, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1964, 0.1822, 0.1503, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1868, 0.1503, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1868, 0.1474, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1991, 0.1435, 0.1322]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2123, 0.1838, 0.1207, 0.1145]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2257, 0.1923, 0.1202, 0.1182]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2257, 0.1921, 0.1193, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.251, 0.2072, 0.1182, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2806, 0.2262, 0.1259, 0.1211]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3144, 0.2492, 0.1522, 0.1486, 0.1266]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3508, 0.2748, 0.1735, 0.1268, 0.106]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3872, 0.3057, 0.1867, 0.1247, 0.1247]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3871, 0.3027, 0.1862, 0.1209]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4503, 0.3482, 0.1988, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5211, 0.4072, 0.2132, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5907, 0.4514, 0.2312, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4486, 0.2312, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.5357, 0.2364, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.4743, 0.2384, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.5123, 0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2384, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2384, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.252, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2635, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2628, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2653, 0.1161]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2637, 0.1075]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 83, "target": "chair", "source": "cached_bbox_step81", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box is a single-seat chair with a cushioned seat and backrest, which matches the criteria for a chair.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.6309, 0.5323, 0.2475, 0.1282, 0.1279]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.6593, 0.5753, 0.2778, 0.1247, 0.1243]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.6593, 0.5753, 0.2759, 0.1234, 0.1233]}
@@ -1530,119 +1141,7 @@
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4036, 0.1888, 0.165]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4036, 0.1888, 0.165]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4036, 0.1888, 0.165]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 90, "target": "chair", "verdict": "REJECT", "conf": 0.8, "saw": "bed", "reason": "The object in the foreground appears to be part of a bed, not a single-seat chair.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3867, 0.2432]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4427, 0.271]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4432, 0.2721]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4388, 0.2721]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4349, 0.2721]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4349, 0.2721]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4796, 0.2603]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4402, 0.2603]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4379, 0.2603]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4457, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4446, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4436, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4439, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.444, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.444, 0.2769]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4889, 0.2578]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4894, 0.2578]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4903, 0.2578]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5444, 0.2678]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5444, 0.2678]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6349, 0.3018]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6336, 0.3018]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6908, 0.3081]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1805, 0.1493]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1879, 0.1493]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2071, 0.1928]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2071, 0.1928]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2071, 0.1928]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2123, 0.1871]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2123, 0.1871]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2246, 0.19]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2251, 0.19]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.245, 0.2017]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.269, 0.2132]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2996, 0.2234]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3379, 0.2315]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3386, 0.2315]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3927, 0.2528]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.462, 0.2744]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5516, 0.2945]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6651, 0.3105]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6703, 0.3146]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6663, 0.3146]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6657, 0.3146]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6656, 0.3146]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6656, 0.3146]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.7296, 0.3494]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.7296, 0.3494]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.429, 0.3494]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.4816, 0.3217]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5343, 0.3217]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.9135, 0.5826, 0.4382, 0.3568, 0.2301, 0.175, 0.1255, 0.1254]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.793, 0.6329, 0.4561, 0.4213, 0.2059, 0.1771, 0.1659, 0.1258]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.793, 0.6194, 0.4561, 0.4217, 0.2059, 0.1757, 0.1659, 0.1242]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.793, 0.5756, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.8003, 0.5963, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.8009, 0.5974, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5974, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.599, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6065, 0.4561, 0.4217, 0.2059, 0.1805, 0.1659, 0.1292]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6065, 0.4561, 0.4217, 0.2059, 0.1841, 0.1659, 0.1328]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6065, 0.4561, 0.422, 0.2059, 0.1819, 0.1659, 0.1305]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6446, 0.4656, 0.4166, 0.1966, 0.1815, 0.1525, 0.1293]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6075, 0.4656, 0.4166, 0.1946, 0.1815, 0.1525, 0.1273]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4815, 0.4656, 0.4166, 0.1946, 0.1815, 0.1525, 0.1273]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4815, 0.4656, 0.4166, 0.193, 0.1815, 0.1525, 0.1258]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5005, 0.4846, 0.3545, 0.2118, 0.164, 0.127, 0.1]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5005, 0.4846, 0.3545, 0.211, 0.164, 0.1261, 0.1]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5317, 0.4714, 0.3172, 0.232, 0.1489, 0.1232, 0.1]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4714, 0.3972, 0.3411, 0.3172, 0.232, 0.1489, 0.1232, 0.1]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4425, 0.4194, 0.3996, 0.3004, 0.2544, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4194, 0.3968, 0.3004, 0.2544, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4194, 0.3967, 0.3004, 0.2544, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4474, 0.3795, 0.3267, 0.2451, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4458, 0.3795, 0.3267, 0.2451, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5339, 0.342, 0.3209, 0.2484, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6076, 0.3127, 0.3078, 0.248, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6712, 0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.29, 0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2895, 0.2883, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2895, 0.244, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3078, 0.2644, 0.248, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3209, 0.2484, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3267, 0.2451, 0.1232, 0.1, 0.0955]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3267, 0.2451, 0.1232, 0.1, 0.0964]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3527, 0.2263, 0.1506, 0.1232, 0.1]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3504, 0.2263, 0.1503, 0.1232, 0.1]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4004, 0.2042, 0.1645, 0.1232, 0.1]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4528, 0.1867, 0.1821, 0.1569, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5001, 0.2055, 0.1716, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5002, 0.2069, 0.1742, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.582, 0.2343, 0.1952, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6566, 0.2659, 0.2238, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5336, 0.2659, 0.2238, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4809, 0.2659, 0.2238, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2615, 0.231, 0.2093, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2615, 0.231, 0.2087, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2615, 0.231, 0.2087, 0.1234, 0.1232]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2643, 0.231, 0.2087, 0.1234, 0.1232]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 90, "target": "chair", "source": "cached_bbox_step86", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair, as indicated by its structure and the context of the room. The padded close-up crop further confirms this.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2886, 0.2478, 0.1335]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2883, 0.243, 0.1307]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.3246, 0.2796]}
@@ -1713,8 +1212,7 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.5598, 0.4897]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.5598, 0.4897]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.5646, 0.4897]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 130, "target": "toilet", "verdict": "REJECT", "conf": 0.95, "saw": "bathroom sink/vanity", "reason": "The object in the foreground is a bathroom sink/vanity, not a toilet. It lacks a toilet bowl, seat, lid, and flush tank.", "has_bbox": false}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 274, "target": "toilet", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box is a toilet with a visible tank and lid, which aligns with the target definition.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 130, "target": "toilet", "source": "cached_bbox_step128", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The red bounding box in the left image indicates a toilet, which is confirmed by the presence of a toilet bowl with a seat and lid, as well as a flush tank in the right image.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4694, 0.2835, 0.1953]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4694, 0.2835, 0.1953]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4694, 0.2835, 0.1953]}
@@ -1808,8 +1306,8 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.6029, 0.2067]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.5013, 0.2067]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.6845, 0.2067]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 146, "target": "toilet", "verdict": "REJECT", "conf": 0.9, "saw": "Bathtub", "reason": "The object in the foreground is a bathtub, not a toilet. It lacks a toilet bowl, seat, or flush tank.", "has_bbox": false}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 183, "target": "toilet", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box appears to be a toilet with a visible seat and tank, matching the criteria for a toilet.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 146, "target": "toilet", "source": "cached_bbox_step144", "verdict": "REJECT", "conf": 0.8, "saw": "Toilet", "reason": "The object in the red box appears to be a bathroom sink, not a toilet. It lacks the typical features of a toilet such as a bowl, seat, and lid.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 183, "target": "toilet", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object has features consistent with a toilet, including a bowl and tank, despite some noise in the 3D scan.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1506, 0.1465, 0.1356, 0.1276]}
 {"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a tv.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=carpet, closet, doorway, floor, home, living room, red, room, wood wall (room probability: 2.4%)\nArea 2: room=hall, objects=beam, bedroom, bureau, cabinet, carpet, ceiling, closet, doorway, drawer, dresser, floor, furniture, lead to, living room, hallway, peel, red, room, wood floor (room probability: 2.4%)\nArea 3: room=laundry_room, objects=appliance, bu", "response": "```json\n{\"Index\": 2, \"Reason\": \"Area 2 contains the highest number of objects that could potentially be associated with a TV, such as a dresser and a bureau, which are common places to find one.\"}\n```", "parsed_index": 2, "parsed_ok": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1506, 0.1465, 0.1356, 0.1276]}
@@ -2009,7 +1507,7 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1954, 0.1347, 0.1199, 0.1131]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1853, 0.1348, 0.1199, 0.1131]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1754, 0.1353, 0.1199, 0.1131]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 345, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular shape with a dark display panel, resembling a television. The surrounding area includes a media console, which supports this identification.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 345, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular shape with a dark display panel, resembling a television. It is placed on a stand, which is typical for TVs.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1619, 0.1269]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1619, 0.1269]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1619, 0.1269]}
@@ -2224,7 +1722,7 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1409, 0.1375, 0.1179, -1.0]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1409, 0.1375, 0.1234, -1.0]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1409, 0.1375, 0.1363, -1.0]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 412, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark/light display panel with a TV bezel, indicating it is an electronic television.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 412, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark/light display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.432, 0.3692, 0.1139, 0.1124, 0.1108]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.7378, 0.4332, 0.3776, 0.1172, 0.1163, 0.1153]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.7872, 0.4701, 0.458, 0.1166, 0.1159, 0.1155]}
@@ -2455,7 +1953,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.136, 0.1338, 0.1225, 0.1212, 0.1204]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.136, 0.1338, 0.1225, 0.1212, 0.1204]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.136, 0.1239, 0.1225, 0.1212, 0.1204]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 381, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 381, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
 {"t": "stair_landing_guard", "ep": 0, "env": 0, "area_m2": 0.0, "blocked": true}
@@ -2525,7 +2023,7 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1132, 0.1119]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1119, 0.1119]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1119, 0.1116]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 177, "target": "tv", "verdict": "REJECT", "conf": 0.9, "saw": "dark furniture/desk", "reason": "The object in the foreground appears to be a dark piece of furniture, likely a desk or table, rather than a television or any other electronic display.", "has_bbox": false}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 177, "target": "tv", "source": "cached_bbox_step169", "verdict": "REJECT", "conf": 0.9, "saw": "Dark furniture/desk", "reason": "The object in the red box appears to be a dark piece of furniture, likely a desk or table, rather than a television or display screen.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2594, 0.2414, 0.2302]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2966, 0.1755, 0.1644]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2966, 0.1755, 0.1644]}
@@ -2541,7 +2039,7 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1692, 0.1225]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1692, 0.1323]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1692, 0.1483]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 227, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark display panel with a TV bezel, indicating it is an electronic television.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 227, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1566, 0.1342]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1566, 0.1342]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1568, 0.1342]}
@@ -2799,7 +2297,7 @@
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3135, 0.197, 0.1222]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.5137, 0.208, 0.1339, 0.1237, 0.1222]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.6012, 0.2184, 0.1363, 0.1223, 0.1222]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 436, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark/light display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 436, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular dark/light display panel with a TV bezel, which is characteristic of a television.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3201, 0.133, 0.1294]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3215, 0.1385, 0.1348]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4421, 0.1357, 0.1342]}
@@ -2834,253 +2332,7 @@
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.4508, 0.2066, 0.1947, 0.1802, 0.1396, 0.1291]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.3776, 0.2066, 0.1802, 0.1796, 0.1339, 0.1193]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.4412, 0.2206, 0.1914, 0.1674, 0.1388, 0.1143, 0.0998]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 69, "target": "tv", "verdict": "REJECT", "conf": 0.9, "saw": "dark cabinet", "reason": "The object appears to be a dark cabinet rather than a television due to its shape, color, and lack of features typical of a TV such as a screen or bezel.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3303, 0.2986, 0.2848, 0.2219, 0.2065, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3303, 0.2848, 0.2763, 0.2219, 0.2065, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3626, 0.314, 0.2529, 0.2166, 0.1948, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3914, 0.3365, 0.2273, 0.2093, 0.1844, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3855, 0.3365, 0.2273, 0.2093, 0.1844, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3696, 0.3365, 0.2273, 0.2093, 0.1844, 0.1524, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4302, 0.3209, 0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3209, 0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3209, 0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3209, 0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3209, 0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2107, 0.1894, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2107, 0.1881, 0.1524, 0.1335, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2101, 0.1953, 0.1524, 0.1389, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2238, 0.2153, 0.1524, 0.133, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2159, 0.1524, 0.1404, 0.1163, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2347, 0.2092, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2557, 0.2282, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2561, 0.225, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2916, 0.2431, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.338, 0.2577, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3847, 0.2795, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3846, 0.2779, 0.1524, 0.1158, 0.1083, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4321, 0.3082, 0.2553, 0.1582, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4846, 0.2699, 0.1697, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.5286, 0.2917, 0.1822, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.386, 0.2917, 0.1822, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4307, 0.2996, 0.2038, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2996, 0.2038, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2872, 0.233, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2872, 0.233, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2872, 0.233, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.304, 0.2539, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3193, 0.2738, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3314, 0.2906, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3314, 0.2857, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3188, 0.3179, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3513, 0.3016, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3787, 0.2843, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3793, 0.2843, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4004, 0.2598, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2598, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1158, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1163, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2391, 0.1524, 0.1258, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2405, 0.1524, 0.1269, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2405, 0.1524, 0.1267, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2405, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2405, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2566, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2566, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2631, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2631, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2631, 0.1524, 0.1263, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2631, 0.1524, 0.1267, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2899, 0.1524, 0.1267, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2899, 0.1524, 0.1267, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3129, 0.1524, 0.1267, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3369, 0.1524, 0.1257, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3599, 0.1518, 0.1243, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1459, 0.1231, 0.1083]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a tv.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=appliance, armchair, cabinet, ceiling, ceiling fan, chair, couch, den, floor, furniture, home, home appliance, kitchen, living room, room, stool, wood floor (room probability: 2.4%)\nArea 2: room=garage, objects=armchair, clock, ceiling, ceiling fan, chair, couch, doorway, floor, furniture, living room, room, stool, wall clock (room probability: 0.2%)\nArea", "response": "```json\n{\n  \"Index\": 1,\n  \"Reason\": \"Area 1 has the highest room probability of 2.4%, and it includes common household items like a cabinet and living room, which are more likely to contain a TV compared to the other areas.\"\n}\n```", "parsed_index": 1, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1408, 0.1222, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1398, 0.1227, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1398, 0.1227, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1398, 0.1227, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1396, 0.1227, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1746, 0.1423, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1852, 0.1431, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.197, 0.1456, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2099, 0.1477, 0.1083]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 165, "target": "tv", "verdict": "REJECT", "conf": 0.9, "saw": "dark doorway/hallway opening", "reason": "The object appears to be a dark doorway or hallway opening rather than a television.", "has_bbox": true}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2908, 0.1083]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 180, "target": "tv", "verdict": "REJECT", "conf": 0.9, "saw": "dark furniture/desk", "reason": "The object appears to be a dark piece of furniture or desk rather than a television or display screen.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2355, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2355, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2371, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2261, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2245, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2243, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2241, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2241, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2241, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.231, 0.1083]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2334, 0.108]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2629, 0.108]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5771, 0.2336]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.9793, 0.2321, 0.2107, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.9773, 0.2321, 0.2107, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.8855, 0.2321, 0.2107, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.8267, 0.2442, 0.2114, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.7953, 0.4555, 0.2442, 0.2114, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4658, 0.2597, 0.2442, 0.2114, 0.1355, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5468, 0.2831, 0.225, 0.1928, 0.1348, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.611, 0.3077, 0.2074, 0.1968, 0.1776, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6041, 0.3077, 0.2074, 0.1968, 0.1776, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6621, 0.3087, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6609, 0.3087, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6609, 0.3087, 0.204, 0.1984, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6609, 0.3087, 0.204, 0.1966, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6609, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6609, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.661, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.661, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6604, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6598, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6598, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6848, 0.6598, 0.2259, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6598, 0.5564, 0.2301, 0.204, 0.2013, 0.1735, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6305, 0.5489, 0.2442, 0.2156, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.6305, 0.5489, 0.243, 0.2224, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5697, 0.5489, 0.243, 0.2231, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.5489, 0.3223, 0.2911, 0.243, 0.2231, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5489, 0.2914, 0.243, 0.2231, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5489, 0.2914, 0.243, 0.2231, 0.1861, 0.1178, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5489, 0.2914, 0.243, 0.2231, 0.184, 0.1178, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5167, 0.2914, 0.243, 0.2231, 0.1839, 0.1178, 0.1151]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5674, 0.2788, 0.2281, 0.2056, 0.2025, 0.1701, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4762, 0.2788, 0.2281, 0.2056, 0.2025, 0.1705, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5291, 0.2487, 0.2199, 0.2195, 0.1857, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4446, 0.2487, 0.2199, 0.2195, 0.1857, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4969, 0.2243, 0.2187, 0.1971, 0.1691, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2243, 0.2187, 0.1971, 0.1691, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2243, 0.2187, 0.1971, 0.1691, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2243, 0.2187, 0.1979, 0.1691, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2239, 0.2187, 0.198, 0.1691, 0.143, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2533, 0.2263, 0.2067, 0.1691, 0.143, 0.1328]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.253, 0.2262, 0.2067, 0.1691, 0.143, 0.1169]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2917, 0.2507, 0.2049, 0.1691, 0.143, 0.1233, 0.1179]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.3411, 0.2768, 0.2009, 0.1691, 0.143, 0.1226, 0.1183]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4053, 0.3056, 0.195, 0.1691, 0.143, 0.12, 0.1194]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4086, 0.3102, 0.195, 0.1691, 0.143, 0.1254, 0.1231]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4831, 0.3608, 0.1806, 0.1691, 0.143, 0.1278, 0.1252]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5592, 0.4152, 0.1691, 0.1681, 0.143, 0.1266, 0.1251]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.6219, 0.4685, 0.1802, 0.1789, 0.1691, 0.143, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5228, 0.4685, 0.1805, 0.179, 0.1691, 0.143, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4867, 0.4864, 0.1958, 0.1909, 0.1691, 0.143, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4867, 0.4864, 0.1968, 0.1956, 0.1691, 0.143, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5328, 0.4929, 0.2193, 0.2153, 0.1691, 0.143, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4929, 0.2328, 0.2195, 0.2153, 0.2, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4929, 0.2328, 0.2195, 0.2153, 0.2, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4929, 0.2328, 0.2195, 0.2155, 0.2, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4285, 0.2745, 0.2328, 0.2195, 0.2155, 0.2, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3047, 0.2718, 0.2328, 0.2195, 0.2155, 0.2, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.357, 0.3134, 0.2184, 0.2146, 0.2137, 0.1851, 0.1691, 0.143, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4238, 0.3671, 0.2188, 0.208, 0.1976, 0.1691, 0.143, 0.1308, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.5083, 0.4353, 0.2168, 0.2002, 0.1844, 0.1691, 0.143, 0.1308, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.6061, 0.5168, 0.2126, 0.1918, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.668, 0.6095, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.6675, 0.6095, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1127]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6095, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6095, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6104, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6106, 0.2066, 0.1833, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.7506, 0.2094, 0.1814, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.8397, 0.2101, 0.1785, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.8398, 0.2101, 0.1785, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.8407, 0.2101, 0.1785, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.8407, 0.2101, 0.1785, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.9053, 0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2181, 0.181, 0.1691, 0.143, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2188, 0.1829, 0.1691, 0.143, 0.136, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2188, 0.1829, 0.1691, 0.143, 0.136, 0.1308, 0.1308, 0.1308, 0.1142]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2188, 0.1829, 0.1691, 0.143, 0.136, 0.1308, 0.1308, 0.1308, 0.1146]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2077, 0.1791, 0.1691, 0.143, 0.136, 0.1308, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2077, 0.1791, 0.1691, 0.1675, 0.143, 0.1424, 0.1308, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2056, 0.1813, 0.1691, 0.1555, 0.143, 0.1308, 0.1308, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2056, 0.1813, 0.1691, 0.1595, 0.1571, 0.143, 0.1308, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2155, 0.2124, 0.1899, 0.1691, 0.1678, 0.143, 0.1308, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2259, 0.2174, 0.1986, 0.1807, 0.1691, 0.1617, 0.143, 0.1308, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.237, 0.2203, 0.2069, 0.1915, 0.1691, 0.1522, 0.143, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2561, 0.2208, 0.2142, 0.2066, 0.1691, 0.1474, 0.143, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2805, 0.2248, 0.2199, 0.2188, 0.1691, 0.143, 0.1411, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3157, 0.271, 0.2235, 0.2144, 0.1691, 0.143, 0.1376, 0.1308, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3134, 0.2636, 0.2235, 0.2144, 0.1691, 0.143, 0.1352, 0.118, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.356, 0.2973, 0.2378, 0.2197, 0.1873, 0.1691, 0.143, 0.1147, 0.1123]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4085, 0.3543, 0.2514, 0.2227, 0.2003, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4667, 0.4367, 0.2632, 0.2232, 0.217, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4641, 0.4367, 0.2632, 0.2232, 0.2149, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.4666, 0.254, 0.2377, 0.2103, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.479, 0.2683, 0.2422, 0.1979, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.479, 0.268, 0.2422, 0.1979, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.268, 0.1979, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2677, 0.1979, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3061, 0.1937, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1883, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2016, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2016, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2068, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2103, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2086, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2212, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2335, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2338, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2481, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2449, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2779, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.325, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3248, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3408, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.336, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.311, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3086, 0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a tv.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=rec_room, objects=beam, bedroom, bookshelf, carpet, ceiling, closet, doorway, floor, home, lead to, living room, hallway, picture frame, red, room (room probability: 2.4%)\nArea 2: room=sauna, objects=bathroom, bed, bedroom, carpet, ceiling, closet, damage, door, doorway, floor, peel, repair, room, tear (room probability: 0.0%)\nArea 3: room=sauna, objects=bathroom, bath", "response": "```json\n{\"Index\": 1, \"Reason\": \"The rec_room has a higher probability of containing a TV compared to the sauna and bathroom areas, which do not have any indication of a TV presence.\"}\n```", "parsed_index": 1, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1691, 0.143, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1689, 0.1429, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1689, 0.1426, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1689, 0.1397, 0.1147]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1743, 0.1689, 0.1383]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1862, 0.1689, 0.1367]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1995, 0.1689, 0.1364]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2139, 0.1689, 0.1383]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2286, 0.1689, 0.1392]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2428, 0.2202, 0.1412]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2552, 0.2337, 0.2011]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2645, 0.2509, 0.221]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2712, 0.2694, 0.2268]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2887, 0.2693, 0.2577]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 67, "target": "tv", "source": "cached_bbox_step60", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular shape with a dark panel, resembling a television screen, and is positioned in a way consistent with a TV setup.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.5556, 0.2372, 0.2076, 0.1223]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.5556, 0.2372, 0.2076, 0.1223]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.5556, 0.2372, 0.2076, 0.1223]}
@@ -3099,7 +2351,7 @@
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4902, 0.4197, 0.2458]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.5717, 0.4644, 0.2755]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.604, 0.5249, 0.3146]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 44, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 44, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2756, 0.2071, 0.142, 0.142]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2753, 0.2071, 0.142, 0.142]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3149, 0.2071, 0.142, 0.142]}
@@ -3129,102 +2381,8 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.4436, 0.3734, 0.1945, 0.1935]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4271, 0.2507, 0.2013]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4914, 0.2729, 0.2091]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 60, "target": "toilet", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the left panel is clearly a toilet with a visible bowl, seat, and tank, matching the criteria for a toilet as per the rule.", "has_bbox": true}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 34, "target": "chair", "verdict": "REJECT", "conf": 0.8, "saw": "wooden furniture", "reason": "The object appears to be part of a wooden piece of furniture, possibly a cabinet or shelf, rather than a single-seat chair.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6433, 0.1851]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6279, 0.172]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.6279, 0.172]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.5565, 0.172]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3726, 0.3603]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.3904, 0.3678]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4131, 0.3267, 0.1923, 0.1156, 0.1154, 0.105]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3232, 0.1889, 0.1121, 0.112, 0.105]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3186, 0.1915, 0.1129, 0.1126, 0.1093]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3188, 0.1918, 0.1132, 0.1129, 0.1108]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3337, 0.2011, 0.1134, 0.1129, 0.1109]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3431, 0.2087, 0.1134, 0.1129, 0.1109]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4129, 0.3368, 0.2048, 0.1128, 0.1126, 0.111]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4127, 0.3368, 0.2033, 0.1127, 0.1116, 0.1103]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4144, 0.3368, 0.2033, 0.1127, 0.1116, 0.1103]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4997, 0.3569, 0.2125, 0.1127, 0.1116, 0.1103]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4988, 0.3576, 0.113, 0.1104, 0.0998]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6025, 0.3965, 0.113, 0.1096, 0.1011]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6259, 0.4036, 0.1149, 0.113, 0.1111]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6259, 0.3755, 0.1108, 0.1103, 0.1097]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.6857, 0.4213, 0.1638, 0.1103, 0.1089]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5468, 0.4213, 0.1631, 0.1103, 0.1066]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4213, 0.3821, 0.1631, 0.1103, 0.1066]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4213, 0.3821, 0.1625, 0.1103, 0.1057]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4407, 0.4033, 0.1769, 0.1103, 0.1076]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4407, 0.4033, 0.178, 0.1124, 0.1121]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4872, 0.3751, 0.2004, 0.1725, 0.1347]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3987, 0.3751, 0.2004, 0.172, 0.1343]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4458, 0.3223, 0.2183, 0.1851, 0.0988]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3223, 0.2183, 0.1851, 0.0988]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3223, 0.2183, 0.184, 0.0988]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3223, 0.2213, 0.1882, 0.1362]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3223, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3223, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.288, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3212, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3026, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3026, 0.2221, 0.1882, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.319, 0.1994, 0.1731, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.319, 0.1994, 0.1731, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.353, 0.1852, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.342, 0.1852, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3972, 0.1787, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4045, 0.1787, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4695, 0.179, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5529, 0.178, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4182, 0.1757, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4181, 0.1757, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4203, 0.1757, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4185, 0.1757, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.47, 0.1685, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4684, 0.1685, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4904, 0.1685, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4927, 0.1685, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.4926, 0.1685, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5679, 0.1715, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5717, 0.1715, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5734, 0.1715, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5733, 0.1715, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6095, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6209, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6212, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6215, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6218, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.6214, 0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1173]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a chair.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=balustrade, carpet, door, doorway, floor, lead, lead to, hallway, room, stair, stairwell (room probability: 3.3%)\nArea 2: room=hall, objects=bathroom, bathroom accessory, bathroom cabinet, bathroom sink, bedroom, cabinet, corridor, doorway, floor, lead to, hallway, mirror, room, wall lamp, sink, vanity (room probability: 3.3%)\nArea 3: room=bathroom, ob", "response": "```json\n{\"Index\": 1, \"Reason\": \"Area 1 has the highest room probability of 3.3%, and it includes 'hall' which is more likely to contain a chair compared to the other areas that are primarily bathrooms or hallways without specific mention of furniture.\"}\n```", "parsed_index": 1, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1173]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1348, 0.1196, 0.1166]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.169, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1724, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1747, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1758, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1758, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1836, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.191, 0.1348, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.191, 0.1348, 0.1186]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2069, 0.1754, 0.1348]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2061, 0.1743, 0.1343]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2321, 0.1917, 0.1343, 0.1277]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2662, 0.2149, 0.1403, 0.1378]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3059, 0.2401, 0.1334, 0.1321, 0.1084]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 161, "target": "chair", "verdict": "REJECT", "conf": 0.9, "saw": "couch", "reason": "The object in the foreground is a multi-seat couch, not a single-seat chair.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.5675, 0.4725, 0.219, 0.2074]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 166, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair based on its shape and context within the room.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 60, "target": "toilet", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object has a toilet bowl with a lid and appears to be mounted on a wall, which is consistent with a toilet. The padding in the cropped image does not change this classification.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 34, "target": "chair", "source": "cached_bbox_step32", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box appears to be a single-seat chair with a backrest and legs, which aligns with the definition of a chair.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2613, 0.2354, 0.1302]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2613, 0.2328, 0.1302]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2614, 0.2328, 0.1302]}
@@ -3382,7 +2540,7 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.5068, 0.3175, 0.2694, 0.2406]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.3159, 0.2406]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.313, 0.2406]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 194, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 194, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.224, 0.1781, 0.1194, 0.1178, 0.1161]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2011, 0.1993, 0.1231, 0.1184, 0.1169]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2011, 0.1993, 0.1231, 0.1184, 0.1169]}
@@ -3520,8 +2678,8 @@
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.7123, 0.4236, 0.3501, 0.2304, 0.1799, 0.1197, 0.1118, 0.1105]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.7138, 0.4236, 0.3501, 0.2304, 0.1945, 0.1197, 0.1118, 0.1105]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.7149, 0.4236, 0.3501, 0.2304, 0.2016, 0.1197, 0.1118, 0.1105]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 165, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for two or more people.", "has_bbox": true}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 105, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair based on its shape and context within the room.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 165, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 105, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "armchair", "reason": "The object in the red box appears to be a single-seat armchair, which matches the criteria for a chair as defined by the rule.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.27, 0.1945, 0.1091]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.272, 0.1945, 0.1091]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.27, 0.1945, 0.1091]}
@@ -3591,7 +2749,7 @@
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.5387, 0.1131]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.6014, 0.1131]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.4634, 0.1131]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 97, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair based on its shape and context within the room.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 97, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair based on its shape and structure, despite some noise in the 3D scan.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1991, 0.1903, 0.1654, 0.1534]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1984, 0.1903, 0.1654, 0.1534]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2177, 0.1654, 0.1534, 0.1354]}
@@ -4047,10 +3205,10 @@
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.6506, 0.4148, 0.3489, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.6506, 0.4148, 0.3495, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.5803, 0.3999, 0.3489, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5803, 0.3999, 0.35, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5803, 0.3993, 0.3496, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.557, 0.4036, 0.3496, 0.2187, 0.1915, 0.1684, 0.112, 0.1064]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 96, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for two or more people.", "has_bbox": true}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5803, 0.3999, 0.3495, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5803, 0.3993, 0.349, 0.2178, 0.1701, 0.1684, 0.112, 0.1064]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.557, 0.4036, 0.349, 0.2187, 0.1915, 0.1684, 0.112, 0.1064]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 95, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2015, 0.1938, 0.1107]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2015, 0.1939, 0.1107]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2015, 0.1939, 0.1107]}
@@ -4235,8 +3393,8 @@
 {"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a couch.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=apartment, ceiling, closet, doorway, floor, furniture, hardwood, hardwood floor, lead to, living room, hallway, room, white, wood floor (room probability: 6.1%)\nArea 2: room=bedroom, objects=bed, bedcover, bedroom, blanket, lamp, ceiling, comfort, floor, nightstand, pillow, room, wall lamp, white, window, wood floor (room probability: 7.5%)\nArea 3: roo", "response": "```json\n{\n  \"Index\": 1,\n  \"Reason\": \"The living room is the most likely location for a couch as it is commonly associated with such furniture.\"\n}\n```", "parsed_index": 1, "parsed_ok": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1739, 0.1391, 0.1111, 0.1072, 0.1072]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1739, 0.1391, 0.1111, 0.1072, 0.1072]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 198, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for two or more people.", "has_bbox": true}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 49, "target": "tv", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular shape with a dark display panel and a visible bezel, which is characteristic of a television.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 198, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 49, "target": "tv", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "TV", "reason": "The object has a distinct rectangular shape with a dark display panel, which is characteristic of a television. The presence of a stand and the context of the room further support this identification.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4426, 0.123, 0.1214, 0.1205, 0.119]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4433, 0.123, 0.1214, 0.1205, 0.119]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4433, 0.123, 0.1214, 0.1205, 0.119]}
@@ -4270,11 +3428,7 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.123, 0.1211, 0.1196, 0.119]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.123, 0.121, 0.1196, 0.119]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.123, 0.1212, 0.1199, 0.1197]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 166, "target": "chair", "verdict": "REJECT", "conf": 0.9, "saw": "Multi-seat couch", "reason": "The object in the red box appears to be a multi-seat couch rather than a single-seat chair.", "has_bbox": true}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.5916, 0.3732, 0.3691, 0.322, 0.2761, 0.1738, 0.1214]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 169, "target": "chair", "verdict": "REJECT", "conf": 0.8, "saw": "stool", "reason": "The object appears to be a stool rather than a chair due to its single seat and lack of backrest.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.7181, 0.4746, 0.4494, 0.3994, 0.2579, 0.1801, 0.1214]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 171, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box is a single-seat chair with distinct armrests and a backrest, clearly identifiable as a chair.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 166, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair, as indicated by its armrests and the lack of additional seating space.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3842, 0.1779, 0.1088, 0.1061]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3842, 0.1776, 0.1088, 0.1061]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.4235, 0.1911, 0.1088, 0.1061]}
@@ -4312,7 +3466,7 @@
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.3775, 0.358, 0.3549, 0.2773, 0.2138, 0.2002, 0.1203, 0.1088, 0.1061]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.4478, 0.4055, 0.3997, 0.3212, 0.2091, 0.1952, 0.1198, 0.1088, 0.1061]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.4478, 0.4055, 0.3997, 0.3212, 0.2288, 0.1952, 0.1198, 0.1196, 0.1088, 0.1061]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 66, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 66, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4664, 0.4227, -1.0]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4664, 0.4227, -1.0]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4664, 0.4227, -1.0]}
@@ -4441,7 +3595,7 @@
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.5423, 0.2687, 0.2602, 0.2133, 0.1306, 0.1267, -1.0, -1.0]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.5539, 0.2687, 0.2602, 0.2133, 0.1306, 0.1267, -1.0, -1.0]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.6322, 0.2593, 0.2533, 0.1965, 0.1306, 0.1267, -1.0, -1.0]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 158, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object in the left panel has a visible mattress, bed frame, headboard, bedding, and sleeping pillows, confirming it is a bed.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 158, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, headboard, bedding, and pillows, which are characteristic features of a bed.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.3742, 0.3122, 0.2943, 0.2917, 0.1843, 0.1308, 0.1293]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.4091, 0.2929, 0.2868, 0.2612, 0.2359, 0.1308, 0.1293]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.4419, 0.2862, 0.2628, 0.2497, 0.2362, 0.1308, 0.1293]}
@@ -4616,7 +3770,7 @@
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.3902, 0.2207, 0.1808, 0.173, 0.1607, 0.1513, 0.1483, 0.1433, 0.1374, 0.131]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.4591, 0.2738, 0.2379, 0.1906, 0.1627, 0.1607, 0.1513, 0.1483, 0.1433, 0.131]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.5272, 0.297, 0.2566, 0.2068, 0.1816, 0.1607, 0.1513, 0.1483, 0.1433, 0.131]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 189, "target": "toilet", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box is a porcelain toilet with a seat/lid and flush tank, matching the criteria for a toilet.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 189, "target": "toilet", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box is a toilet with a seat/lid and a flush tank, matching the criteria for a toilet.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2261, 0.1809, 0.1653]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2261, 0.1809, 0.1653]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2261, 0.1809, 0.1653]}
@@ -4628,7 +3782,7 @@
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2868, 0.2403, 0.1008]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2463, 0.2433, 0.1008]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2791, 0.2439, 0.1008]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 39, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box is a single-seat chair with a backrest and armrests, which fits the definition of a dining chair.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 39, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box appears to be a single-seat chair, likely a dining chair, based on its shape and context within the room.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2189, 0.1761, 0.1672, 0.1016]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2177, 0.1761, 0.1672, 0.1016]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2189, 0.1741, 0.1672, 0.1016]}
@@ -4773,7 +3927,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1555, 0.153, 0.1054, 0.0998, 0.0945]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1555, 0.153, 0.1043, 0.0998, 0.0945]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1936, 0.1555, 0.153, 0.0998, 0.0945]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 164, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "couch", "reason": "The object in the red box is a continuous multi-seat upholstered sofa with a backrest, suitable for two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 164, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "couch", "reason": "The object in the red box is a multi-seat upholstered sofa with a continuous cushion, suitable for two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.1915, 0.1372, 0.1369, 0.1352, 0.1311, 0.1248, 0.1247, 0.1208, 0.1206]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.2072, 0.1851, 0.1826, 0.1372, 0.1369, 0.1248, 0.1247, 0.1208, 0.1206]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.2282, 0.1949, 0.1841, 0.1372, 0.1369, 0.1248, 0.1247, 0.1208, 0.1206]}
@@ -5359,7 +4513,7 @@
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.2457, 0.1757, 0.1503, 0.1357, 0.1233, 0.1095, 0.1091, 0.1085, 0.1059, 0.1055]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.2335, 0.1835, 0.1503, 0.1357, 0.1233, 0.1095, 0.1094, 0.1085, 0.1059, 0.1055]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.2209, 0.191, 0.1503, 0.1357, 0.1233, 0.1095, 0.1094, 0.1085, 0.1059, 0.1055]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 128, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object in the red box contains a visible mattress, bed frame, bedding, and sleeping pillows, confirming it is a bed.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 128, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and pillows, which are characteristic of a bed.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3554, 0.3086, 0.1367, 0.1365]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3554, 0.3086, 0.1367, 0.1365]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.3554, 0.3086, 0.1367, 0.1365]}
@@ -5517,86 +4671,7 @@
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.3171, 0.2312, 0.2073, 0.2071, 0.2012, 0.1837, 0.1328, 0.1309, 0.1286, 0.1184]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.3464, 0.2312, 0.2073, 0.2071, 0.2022, 0.2012, 0.133, 0.1321, 0.1286, 0.1184]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.3757, 0.2312, 0.2235, 0.2073, 0.2071, 0.2012, 0.1549, 0.1326, 0.1307, 0.1286]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 179, "target": "toilet", "verdict": "REJECT", "conf": 0.9, "saw": "Trash can", "reason": "The object in the red box appears to be a trash can, not a toilet. It lacks the characteristic features of a toilet such as a bowl, seat, lid, and flush tank.", "has_bbox": true}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.6576, 0.3333, 0.2672, 0.2573, 0.2468, 0.2312, 0.2073, 0.2071, 0.2012, 0.1286]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 185, "target": "toilet", "verdict": "REJECT", "conf": 0.9, "saw": "bathroom sink/vanity", "reason": "The object in the foreground appears to be a bathroom sink/vanity based on its shape and the presence of toiletries, which does not match the criteria for a toilet.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1951, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1951, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1951, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1951, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1945, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1945, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3493, 0.2573, 0.2511, 0.2312, 0.2073, 0.2071, 0.2012, 0.1947, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3471, 0.2577, 0.2573, 0.2312, 0.2115, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3413, 0.2633, 0.2573, 0.2312, 0.2288, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3327, 0.2674, 0.2573, 0.2485, 0.2312, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3327, 0.2674, 0.2573, 0.2312, 0.2073, 0.2071, 0.2012, 0.1287, 0.1286, 0.1285]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3358, 0.2808, 0.2573, 0.2312, 0.2073, 0.2071, 0.2012, 0.1883, 0.1286, 0.1252]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3358, 0.2573, 0.2312, 0.2073, 0.2071, 0.2012, 0.1991, 0.1381, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.351, 0.2573, 0.2312, 0.2177, 0.2073, 0.2071, 0.2012, 0.1428, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3648, 0.2573, 0.2383, 0.2312, 0.2092, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3665, 0.2383, 0.2312, 0.2092, 0.2073, 0.2071, 0.2012, 0.1286, 0.1218, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4021, 0.2512, 0.2312, 0.2213, 0.2073, 0.2071, 0.2012, 0.1286, 0.1218, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3893, 0.2512, 0.2312, 0.2213, 0.2073, 0.2071, 0.2012, 0.1286, 0.1227, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4315, 0.2487, 0.2312, 0.2247, 0.2073, 0.2071, 0.2012, 0.1286, 0.1201, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4811, 0.2435, 0.2312, 0.2263, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184, 0.115]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.5371, 0.2361, 0.2312, 0.2259, 0.2073, 0.2071, 0.2012, 0.1286, 0.1184, 0.1178]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.5707, 0.2312, 0.2273, 0.2237, 0.2073, 0.2071, 0.2012, 0.1286, 0.1231, 0.1188]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.6266, 0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1239, 0.1196]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.4483, 0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.124, 0.1214]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.124, 0.1214]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.124, 0.1228]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.124, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2178, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2197, 0.2168, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2396, 0.2379, 0.2312, 0.2073, 0.2071, 0.2012, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2396, 0.2379, 0.2312, 0.2073, 0.2071, 0.2005, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.261, 0.2563, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2736, 0.2549, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2736, 0.2544, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2736, 0.2544, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2906, 0.2497, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3057, 0.2686, 0.2312, 0.2073, 0.2071, 0.2004, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3057, 0.2312, 0.2073, 0.2071, 0.2025, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3378, 0.2312, 0.2073, 0.2071, 0.1959, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3719, 0.2312, 0.2073, 0.2071, 0.1697, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.364, 0.2312, 0.2073, 0.2071, 0.1649, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4187, 0.2312, 0.2073, 0.2071, 0.1395, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4506, 0.2312, 0.2073, 0.2071, 0.1623, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.5053, 0.2312, 0.2073, 0.2071, 0.1717, 0.1286, 0.1265, 0.1234, 0.1229, 0.1184]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3915, 0.2312, 0.2073, 0.2071, 0.1769, 0.1714, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3771, 0.2312, 0.2073, 0.2071, 0.1769, 0.1714, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3791, 0.2312, 0.2073, 0.2071, 0.1765, 0.1714, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2073, 0.2071, 0.1765, 0.1714, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=barndoor, objects=bathroom, bathroom accessory, door, doorway, floor, lead to, wall lamp, screen door, shower, sink, tile wall (room probability: 0.0%)\nArea 2: room=bathroom, objects=bath, bathroom, ceiling, pillar, door, doorway, floor, hallway, marble, room, tile wall, window (room probability: 97.0%)\nArea 3: room=hall, objects=wall, corridor, doorway, floor, lea", "response": "```json\n{\n  \"Index\": 2,\n  \"Reason\": \"Area 2 has the highest room probability of 97.0%, and it explicitly mentions 'bathroom' as an object, which strongly suggests the presence of a toilet.\"\n}\n```", "parsed_index": 2, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2073, 0.2071, 0.1765, 0.1714, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2312, 0.2073, 0.2071, 0.1764, 0.1726, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2316, 0.2312, 0.2073, 0.2071, 0.1795, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2316, 0.2312, 0.2073, 0.2071, 0.1802, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2605, 0.2465, 0.2312, 0.2073, 0.1831, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2754, 0.2632, 0.2312, 0.2073, 0.1855, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2945, 0.281, 0.2312, 0.2073, 0.1808, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 15, "scores": [0.4556, 0.3187, 0.2655, 0.2312, 0.2177, 0.1778, 0.1622, 0.1608, 0.1573, 0.1286]}
-{"t": "frontier", "ep": 0, "n": 12, "scores": [0.3187, 0.2655, 0.2312, 0.1761, 0.1626, 0.1619, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 12, "scores": [0.3404, 0.2744, 0.2312, 0.1729, 0.1563, 0.1535, 0.1286, 0.1265, 0.1234, 0.1229]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.3637, 0.2833, 0.2312, 0.1694, 0.1507, 0.1502, 0.1457, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.3872, 0.2918, 0.2312, 0.1649, 0.1452, 0.1441, 0.1381, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 14, "scores": [0.4086, 0.2992, 0.294, 0.2312, 0.1417, 0.1408, 0.1356, 0.1286, 0.1265, 0.1241]}
-{"t": "frontier", "ep": 0, "n": 14, "scores": [0.4252, 0.3196, 0.3049, 0.2312, 0.1403, 0.1396, 0.134, 0.1286, 0.1265, 0.1241]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.4252, 0.3049, 0.3031, 0.2312, 0.1392, 0.139, 0.134, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.4636, 0.3785, 0.3213, 0.2312, 0.139, 0.1368, 0.1339, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.4999, 0.45, 0.338, 0.2312, 0.1937, 0.1353, 0.1339, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.5375, 0.5281, 0.3537, 0.2312, 0.2058, 0.1845, 0.1339, 0.1286, 0.1265, 0.1234]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3282, 0.2312, 0.2058, 0.1845, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3274, 0.2312, 0.2058, 0.1845, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3274, 0.2312, 0.2058, 0.1845, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3536, 0.2312, 0.2115, 0.1935, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3546, 0.2312, 0.2115, 0.1935, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3955, 0.2312, 0.2066, 0.1952, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "frontier", "ep": 0, "n": 11, "scores": [0.4473, 0.2312, 0.2007, 0.1955, 0.1339, 0.1286, 0.1265, 0.1234, 0.1229, 0.1225]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 263, "target": "toilet", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box is a toilet with a visible seat, lid, and flush tank, which aligns with the target definition.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 179, "target": "toilet", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The red-boxed area in the left image shows a typical toilet setup with a visible bowl and tank, which aligns with the criteria for a toilet as per the verification rule.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4534, 0.1813, 0.1647]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4534, 0.1813, 0.1647]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.4533, 0.1813, 0.1647]}
@@ -5733,7 +4808,7 @@
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.4118, 0.2884, 0.1432, 0.1251, 0.1178, 0.1147, 0.1116, 0.1112, 0.1112, 0.1059]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.4809, 0.3284, 0.1432, 0.1353, 0.1178, 0.1147, 0.1116, 0.1112, 0.1112, 0.1059]}
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.5166, 0.3737, 0.1432, 0.1296, 0.1178, 0.1147, 0.1116, 0.1112, 0.1112, 0.1059]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 169, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "Bed", "reason": "The left panel shows a bed with visible mattress, bedding, and a headboard. The right panel is a close-up of the same bed.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 169, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Bed", "reason": "The object has a visible mattress, bedding/blanket/duvet, and appears to be a bed suitable for sleeping.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.5075, 0.401, 0.2285, 0.1551, 0.1058, 0.1041, 0.1013]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.5075, 0.401, 0.2285, 0.1551, 0.1058, 0.1041, 0.1013]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.5088, 0.401, 0.2285, 0.1551, 0.1058, 0.1041, 0.1013]}
@@ -5829,7 +4904,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1705, 0.1229, 0.1094, 0.1063, 0.1015]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.1638, 0.1229, 0.118, 0.1109, 0.1078, 0.1052]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.178, 0.1229, 0.118, 0.1096, 0.1078, 0.1057]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 135, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "single-seat chair", "reason": "The object in the red box appears to be a single-seat chair based on its shape and context within the room.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 135, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "chair", "reason": "The object in the red box appears to be a single-seat chair, matching the criteria for a chair as defined by the rule.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4074, 0.3548, 0.1416, 0.1411, 0.14]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.41, 0.3548, 0.1416, 0.1411, 0.14]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4635, 0.3852, 0.1416, 0.1411, 0.14]}
@@ -6482,7 +5557,7 @@
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.442, 0.2822, 0.1356, 0.1225, 0.1158, 0.1095, 0.1093, 0.107, 0.1059, 0.1057]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.5074, 0.3293, 0.1356, 0.1225, 0.1095, 0.1093, 0.1079, 0.107, 0.1059, 0.1057]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.4723, 0.3293, 0.1356, 0.1274, 0.1225, 0.1095, 0.1093, 0.107, 0.1059, 0.1057]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 186, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and appears to be a bed suitable for sleeping.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 186, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and appears to be designed for sleeping.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2073, 0.204, 0.2, 0.1649]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2073, 0.204, 0.2, 0.1649]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2145, 0.204, 0.2, 0.1649]}
@@ -6560,7 +5635,7 @@
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.7699, 0.142, 0.1417, 0.1202, 0.1162, 0.1162, 0.1071, 0.1067]}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.6923, 0.142, 0.1417, 0.1202, 0.1162, 0.1162, 0.1071, 0.1067]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.1444, 0.1207, 0.1162, 0.1162, 0.1071, 0.1067]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a couch.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=apartment, bedroom, ceiling, corridor, door, doorway, floor, hall, hardwood, hardwood floor, lead to, hallway, room, trim, white, wood floor (room probability: 6.1%)\nArea 2: room=hall, objects=bedroom, closet, door, doorway, floor, hardwood, hardwood floor, lead to, hallway, room, trim, white, wood floor (room probability: 6.1%)\nArea 3: room=hall, obje", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 mentions 'living room', which is the most likely place to find a couch among the given options.\"}\n```", "parsed_index": 3, "parsed_ok": true}
+{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a couch.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=apartment, bedroom, ceiling, corridor, door, doorway, floor, hall, hardwood, hardwood floor, lead to, hallway, room, trim, white, wood floor (room probability: 6.1%)\nArea 2: room=hall, objects=bedroom, closet, door, doorway, floor, hardwood, hardwood floor, lead to, hallway, room, trim, white, wood floor (room probability: 6.1%)\nArea 3: room=hall, obje", "response": "```json\n{\n  \"Index\": 3,\n  \"Reason\": \"Area 3 mentions 'living room', which is the most likely place to find a couch.\"\n}\n```", "parsed_index": 3, "parsed_ok": true}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.1484, 0.1245, 0.1162, 0.1162, 0.1071, 0.1067]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.1484, 0.1245, 0.1162, 0.1162, 0.1071, 0.1067]}
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.1484, 0.1245, 0.1162, 0.1162, 0.1071, 0.1067]}
@@ -6601,7 +5676,7 @@
 {"t": "frontier", "ep": 0, "n": 10, "scores": [0.4175, 0.2062, 0.1887, 0.1484, 0.1274, 0.1245, 0.1194, 0.1151, 0.1071, 0.1067]}
 {"t": "frontier", "ep": 0, "n": 12, "scores": [0.3407, 0.2157, 0.1887, 0.1829, 0.1753, 0.1484, 0.1274, 0.1245, 0.1194, 0.1151]}
 {"t": "frontier", "ep": 0, "n": 12, "scores": [0.3707, 0.2355, 0.2196, 0.1832, 0.1683, 0.1484, 0.1274, 0.1245, 0.1194, 0.1151]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 131, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 131, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.157, 0.0958]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1731, 0.0958]}
 {"t": "frontier", "ep": 0, "n": 2, "scores": [0.1724, 0.0958]}
@@ -6625,7 +5700,7 @@
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2602, 0.1237, 0.1233, 0.1188, 0.0958]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1572, 0.1214, 0.1183, 0.1132, 0.0958]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.1697, 0.1677, 0.1201, 0.1122, 0.0958]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 46, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box appears to be a single-seat chair, likely a dining chair, based on its shape and context within the room.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 46, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box appears to be a single-seat chair, likely a dining chair, based on its shape and context within the room.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4266, 0.3569, 0.1142, 0.1142, 0.1141]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4266, 0.3569, 0.1142, 0.1142, 0.1141]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.4266, 0.3569, 0.1142, 0.1142, 0.1141]}
@@ -6794,7 +5869,7 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.2749, 0.131, 0.1262, 0.1204]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.24, 0.131, 0.1237, 0.1204]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.2028, 0.131, 0.1294, 0.1227, 0.1204]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 206, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 206, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with continuous cushions and a backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.3574, 0.2668, 0.2478, 0.1828, 0.1823, 0.1741, 0.1599, 0.1342, 0.1312, 0.1286]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.3225, 0.2534, 0.2523, 0.1956, 0.1866, 0.1823, 0.1599, 0.1342, 0.1312, 0.1286]}
 {"t": "frontier", "ep": 0, "n": 11, "scores": [0.3225, 0.2534, 0.2523, 0.1956, 0.1866, 0.1823, 0.1599, 0.1342, 0.1312, 0.1286]}
@@ -6992,245 +6067,7 @@
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.5843, 0.2194, 0.1837, 0.164, 0.1316, 0.1256, 0.123]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.6932, 0.2291, 0.183, 0.164, 0.1316, 0.1256, 0.123]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.7324, 0.228, 0.2261, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 227, "target": "toilet", "verdict": "REJECT", "conf": 0.95, "saw": "Tile wall with decorative pattern", "reason": "The image shows a tiled wall with no visible features of a toilet such as a bowl, seat, lid, or flush tank.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2357, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2221, 0.1674, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2211, 0.164, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.227, 0.164, 0.1418, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2323, 0.1995, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2367, 0.2106, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2397, 0.2228, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2397, 0.2224, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2507, 0.2235, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2492, 0.2215, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2685, 0.2257, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3366, 0.2931, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3333, 0.2931, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3063, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3163, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3163, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3424, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3309, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.365, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.4056, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.453, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.434, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5092, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5942, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.5246, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4643, 0.3977, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 272, "target": "toilet", "verdict": "REJECT", "conf": 0.95, "saw": "curtain", "reason": "The object in the foreground is a curtain, not a toilet.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.829, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.694, 0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.164, 0.1316, 0.1256, 0.123]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=hall, objects=appliance, cabinet, ceiling, pillar, doorway, floor, hardwood, hardwood floor, home, home appliance, kitchen, living room, room, white, wood floor (room probability: 0.2%)\nArea 2: room=rec_room, objects=ceiling, chair, table, dinning table, room, wall lamp, stool, window (room probability: 0.0%)\nArea 3: room=hall, objects=apartment, art, ceiling, pill", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 is the most likely to contain a toilet as it is described as a 'hall' which is a common location for toilets in homes and apartments.\"}\n```", "parsed_index": 3, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.164, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1641, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1607, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1577, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1961, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1998, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2026, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2026, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1973, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1256, 0.123]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=cabinet, carpet, ceiling, ceiling fan, chair, floor, furniture, hardwood, hardwood floor, home, home appliance, kitchen, living room, open, room, stool, wood floor (room probability: 0.1%)\nArea 2: room=rec_room, objects=ceiling, chair, table, dinning table, room, wall lamp, stool, window (room probability: 0.0%)\nArea 3: room=living_room, object", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 is the most likely to contain a toilet as it is also labeled as a 'living_room' and includes typical living room objects like an armchair, bed, and furniture, which might suggest a bathroom is nearby or included in this area.\"}\n```", "parsed_index": 3, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.123, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1237, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1241, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.125, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.125, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1257, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1453, 0.1316, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1865, 0.1453, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1924, 0.1453, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.1977, 0.1453, 0.1263, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.202, 0.1871, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2049, 0.2003, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2049, 0.1997, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2199, 0.216, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2452, 0.227, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2765, 0.2371, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3092, 0.2456, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.347, 0.2515, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.3806, 0.2541, 0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1453, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1439, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1271, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1271, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.1389, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1248, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=kitchen, objects=beam, ceiling, chair, dining room, dinning table, floor, hardwood, hardwood floor, kitchen, living room, repair, room, stool, white, wood floor (room probability: 0.5%)\nArea 2: room=kitchen, objects=beam, cabinet, ceiling, chair, damage, table, dining room, dinning table, floor, hardwood, hardwood floor, kitchen, living room, repair, room, stool, w", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 is the only one that explicitly mentions 'dining_room' and has a room probability of 0.0%, which suggests it is less likely to be a common area like a kitchen or living room where toilets are typically located. Therefore, it is more plausible that Area 3 contains a toilet.\"}\n```", "parsed_index": 3, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1203]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=kitchen, objects=beam, ceiling, chair, dining room, dinning table, floor, hardwood, hardwood floor, kitchen, living room, repair, room, stool, white, wood floor (room probability: 0.5%)\nArea 2: room=kitchen, objects=beam, cabinet, ceiling, chair, damage, table, dining room, dinning table, floor, hardwood, hardwood floor, kitchen, living room, repair, room, stool, w", "response": "```json\n{\"Index\": 1, \"Reason\": \"The kitchen and dining room areas have the highest room probabilities, but since Area 1 has a higher room probability than Area 2, it is more likely to contain a toilet.\"}\n```", "parsed_index": 1, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1224]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a toilet.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=armchair, carpet, ceiling, ceiling fan, chair, couch, fill, floor, furniture, hardwood floor, home, living room, pillow, room, stool, wood floor (room probability: 0.1%)\nArea 2: room=living_room, objects=armchair, carpet, ceiling, ceiling fan, chair, couch, dinning table, fan, floor, furniture, hardwood, hardwood floor, living room, pillow, roo", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 is the most likely to contain a toilet as it is described as a hall, which is a common location for toilets in residential settings.\"}\n```", "parsed_index": 3, "parsed_ok": true}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1246, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1247, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1246, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.3187, 0.1237, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2885, 0.221, 0.1238, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2788, 0.1879, 0.1236, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1733, 0.1238, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1616, 0.1237, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1555, 0.1239, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1534, 0.1241, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.15, 0.1241, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.1772, 0.1473, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2087, 0.1994, 0.1291, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2272, 0.2118, 0.1315, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2497, 0.2253, 0.1323, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 4, "scores": [0.2495, 0.2272, 0.1331, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3198, 0.2556, 0.2538, 0.2033, 0.1541, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 7, "scores": [0.3578, 0.2928, 0.2795, 0.2601, 0.2215, 0.1546, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4002, 0.305, 0.249, 0.2454, 0.1615, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4433, 0.3317, 0.2849, 0.2795, 0.2189, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4433, 0.3317, 0.2849, 0.279, 0.2137, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4406, 0.3354, 0.3351, 0.3087, 0.2265, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4235, 0.3782, 0.3327, 0.3263, 0.2435, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4301, 0.3962, 0.3606, 0.3241, 0.2646, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3962, 0.3685, 0.3606, 0.3241, 0.2646, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3674, 0.3649, 0.3463, 0.2959, 0.2802, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.4056, 0.3654, 0.305, 0.2945, 0.2709, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3654, 0.305, 0.2945, 0.2709, 0.1903, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3332, 0.2874, 0.2695, 0.246, 0.2031, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.3332, 0.2874, 0.2695, 0.246, 0.1327, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 6, "scores": [0.2937, 0.2645, 0.246, 0.228, 0.1316, 0.1215]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2625, 0.2444, 0.2262, 0.2135, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2625, 0.2444, 0.2262, 0.2135, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2625, 0.2444, 0.2262, 0.2135, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2625, 0.2444, 0.2262, 0.2135, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2673, 0.2582, 0.216, 0.2082, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2673, 0.2374, 0.216, 0.2082, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.2847, 0.2549, 0.2138, 0.2087, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 5, "scores": [0.3011, 0.2754, 0.2101, 0.208, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 3, "scores": [0.2101, 0.208, 0.1216]}
-{"t": "frontier", "ep": 0, "n": 2, "scores": [0.2102, 0.1216]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 227, "target": "toilet", "source": "cached_bbox_step223", "verdict": "ACCEPT", "conf": 0.95, "saw": "Toilet", "reason": "The object in the red box appears to be a toilet bowl with a lid, which is consistent with the target category of a toilet.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.504, 0.2058, 0.1187, 0.1132]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.4881, 0.2199, 0.1182, 0.1132]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.4881, 0.2199, 0.1162, 0.1132]}
@@ -7319,26 +6156,7 @@
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.3268, 0.2348, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.3765, 0.2501, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.3735, 0.2084, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 105, "target": "bed", "verdict": "REJECT", "conf": 0.8, "saw": "couch/sofa", "reason": "The object in the foreground appears to be a couch/sofa rather than a bed due to its shape and the presence of cushions, which are not typical features of a bed.", "has_bbox": false}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6238, 0.2944, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.6238, 0.2944, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3165, 0.2944, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3165, 0.2944, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3165, 0.2944, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.393, 0.3165, 0.1278, 0.1257, 0.1201, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3959, 0.3165, 0.1286, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4367, 0.2922, 0.1889, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2922, 0.2156, 0.1917, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2922, 0.2156, 0.193, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2922, 0.2156, 0.193, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2922, 0.2156, 0.193, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2863, 0.2181, 0.1984, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2863, 0.2181, 0.1984, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3141, 0.149, 0.1386, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3099, 0.149, 0.1386, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.3431, 0.149, 0.1386, 0.1278, 0.1257, 0.1111, 0.1106, 0.1022, 0.1022, 0.0976]}
-{"t": "frontier", "ep": 0, "n": 13, "scores": [0.3393, 0.1848, 0.1687, 0.164, 0.1542, 0.149, 0.1386, 0.1278, 0.1111, 0.1106]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 146, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and sleeping pillows, satisfying the criteria for a bed.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 105, "target": "bed", "source": "cached_bbox_step100", "verdict": "ACCEPT", "conf": 0.95, "saw": "Bed", "reason": "The object has a visible mattress, bed frame, headboard, bedding, and sleeping pillows, matching the criteria for a bed.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.5671, 0.3851, 0.3492, 0.2478, 0.2404]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.5655, 0.3851, 0.3492, 0.2478, 0.2404]}
 {"t": "frontier", "ep": 0, "n": 5, "scores": [0.5668, 0.3851, 0.3492, 0.2478, 0.2404]}
@@ -7443,51 +6261,138 @@
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.4029, 0.2294, 0.1354, 0.1293, 0.1281, 0.1275, 0.1246, 0.1161, 0.1122]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.4651, 0.2503, 0.1331, 0.1293, 0.1281, 0.1275, 0.1246, 0.1161, 0.1122]}
 {"t": "frontier", "ep": 0, "n": 9, "scores": [0.5362, 0.2564, 0.1293, 0.1281, 0.1275, 0.1246, 0.1203, 0.1161, 0.1122]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 118, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 118, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 8, "scores": [0.2775, 0.2112, 0.2032, 0.1708, 0.1171, 0.1135, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1736, 0.1717, 0.1171, 0.1135, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1736, 0.1717, 0.1171, 0.1135, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1736, 0.1717, 0.1171, 0.1135, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1736, 0.1717, 0.1171, 0.1114, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1736, 0.1717, 0.1145, 0.111, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2931, 0.189, 0.1764, 0.1717, 0.1153, 0.111, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3122, 0.1916, 0.1868, 0.1647, 0.1136, 0.111, 0.1099, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3259, 0.2136, 0.183, 0.1136, 0.1119, 0.111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3237, 0.2136, 0.183, 0.1154, 0.1127, 0.1119, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3582, 0.2299, 0.1716, 0.1161, 0.1134, 0.1119, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2299, 0.1942, 0.1716, 0.1161, 0.1119, 0.1118, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2304, 0.209, 0.1161, 0.1146, 0.1119, 0.1114, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2304, 0.209, 0.1154, 0.1146, 0.1119, 0.1112, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2432, 0.2126, 0.1157, 0.1146, 0.1119, 0.1113, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2377, 0.2126, 0.1171, 0.1159, 0.1146, 0.1113, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2608, 0.2023, 0.1155, 0.1146, 0.1125, 0.1113, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2023, 0.1156, 0.1155, 0.1146, 0.1113, 0.1111, 0.1102, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.1854, 0.1155, 0.1146, 0.1113, 0.1111, 0.1102, 0.1078, 0.1053]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.1854, 0.1152, 0.1146, 0.1113, 0.1111, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.1854, 0.1146, 0.1146, 0.1113, 0.1111, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 8, "scores": [0.1854, 0.1146, 0.1146, 0.1126, 0.1111, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3494, 0.1177, 0.1147, 0.1146, 0.1146, 0.113, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3822, 0.1683, 0.1177, 0.1146, 0.1146, 0.1134, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4085, 0.1829, 0.1177, 0.1146, 0.1146, 0.1143, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4087, 0.1829, 0.1279, 0.1154, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4545, 0.1932, 0.1388, 0.1331, 0.1157, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1932, 0.1451, 0.1428, 0.1157, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1926, 0.1727, 0.1445, 0.1429, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1926, 0.1728, 0.1417, 0.1395, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1883, 0.1748, 0.1417, 0.1381, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2044, 0.1922, 0.1921, 0.1356, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2226, 0.2119, 0.2013, 0.1353, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2426, 0.2367, 0.2111, 0.1354, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2378, 0.2367, 0.2111, 0.1354, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2367, 0.2351, 0.2111, 0.1354, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2409, 0.2367, 0.2111, 0.1354, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2409, 0.2367, 0.2111, 0.1354, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2539, 0.2409, 0.2367, 0.1346, 0.1327, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2727, 0.2692, 0.2417, 0.138, 0.1327, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3497, 0.2692, 0.2417, 0.1351, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.3769, 0.2984, 0.2265, 0.1336, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4271, 0.3291, 0.2118, 0.1328, 0.1146, 0.1146, 0.1102, 0.1085, 0.1078]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 73, "target": "bed", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and sleeping pillows, satisfying the criteria for a bed.", "has_bbox": true}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2775, 0.2112, 0.2032, 0.1708, 0.1171, 0.1135, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2775, 0.2112, 0.2032, 0.1708, 0.1171, 0.1135, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2781, 0.2112, 0.2032, 0.1708, 0.1171, 0.1135, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2775, 0.2112, 0.2032, 0.1708, 0.1171, 0.1126, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3208, 0.2168, 0.1841, 0.1171, 0.112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.472, 0.2198, 0.2066, 0.1691, 0.1171, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.5331, 0.2199, 0.2032, 0.1171, 0.1146, 0.1111, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.4925, 0.2199, 0.202, 0.1171, 0.1146, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.5521, 0.2131, 0.2055, 0.1171, 0.1146, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2227, 0.2055, 0.1171, 0.1146, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2573, 0.1863, 0.1171, 0.1146, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2546, 0.1863, 0.1171, 0.1146, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.289, 0.175, 0.1649, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3297, 0.1751, 0.1649, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.2305, 0.2184, 0.1863, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2483, 0.2147, 0.198, 0.1235, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 10, "scores": [0.2834, 0.2342, 0.2099, 0.1246, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3118, 0.2831, 0.2099, 0.1227, 0.1197, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3451, 0.3244, 0.2078, 0.1265, 0.1197, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 10, "scores": [0.4749, 0.3244, 0.2078, 0.1265, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 10, "scores": [0.5289, 0.3517, 0.1934, 0.1258, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3517, 0.2594, 0.1934, 0.1665, 0.1258, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3441, 0.2772, 0.1759, 0.1665, 0.1258, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3441, 0.2772, 0.1759, 0.1665, 0.1265, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3128, 0.2772, 0.1759, 0.1665, 0.1248, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3454, 0.2679, 0.176, 0.1715, 0.1665, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3763, 0.2573, 0.1912, 0.1665, 0.1662, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2573, 0.2137, 0.1917, 0.1665, 0.1662, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2573, 0.2137, 0.1923, 0.1665, 0.1662, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2573, 0.2137, 0.1923, 0.1665, 0.1662, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2573, 0.2137, 0.1923, 0.1665, 0.1662, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.221, 0.1991, 0.1896, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 51, "target": "bed", "source": "cached_bbox_step47", "verdict": "REJECT", "conf": 0.8, "saw": "Couch", "reason": "The object has a cushioned seating area and backrest typical of a couch, not a bed.", "has_bbox": true}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2216, 0.2187, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2404, 0.2278, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2638, 0.2354, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2861, 0.2408, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.3163, 0.2434, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 11, "scores": [0.2921, 0.2429, 0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a bed.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=armchair, bedroom, blue, ceiling, ceiling fan, chair, couch, doorway, floor, furniture, hassock, living room, room, stool (room probability: 4.0%)\nArea 2: room=hall, objects=apartment, armchair, blue, chair, corridor, couch, doorway, hassock, lead to, living room, hallway, mirror, pillow, room (room probability: 0.7%)\nArea 3: room=living_room, obj", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 explicitly mentions 'bedroom' and 'living room', which are more likely to contain a bed compared to the other areas that do not specify the presence of a bedroom or a bed.\"}\n```", "parsed_index": 3, "parsed_ok": true}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1112, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1113, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1205, 0.1171, 0.1146, 0.1132, 0.1114, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1665, 0.1635, 0.1205, 0.1171, 0.1146, 0.1132, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1715, 0.1665, 0.1205, 0.1171, 0.1146, 0.113, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1796, 0.1665, 0.1205, 0.1171, 0.1164, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 9, "scores": [0.1875, 0.1665, 0.1205, 0.1197, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.1945, 0.1665, 0.1205, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2001, 0.1665, 0.1205, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2037, 0.1665, 0.1205, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2051, 0.1665, 0.1205, 0.1171, 0.1146, 0.1124, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2041, 0.1665, 0.1205, 0.1171, 0.1146, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2041, 0.1665, 0.1205, 0.1146, 0.1118, 0.1102, 0.1099, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.213, 0.1665, 0.1205, 0.1146, 0.1102, 0.109, 0.1089, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.22, 0.1665, 0.1205, 0.1149, 0.1146, 0.1104, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2245, 0.1665, 0.1205, 0.1146, 0.1143, 0.111, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2259, 0.1665, 0.1205, 0.1146, 0.1132, 0.1113, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.224, 0.1929, 0.1693, 0.1665, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2191, 0.1857, 0.1665, 0.1646, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2117, 0.2007, 0.1665, 0.1205, 0.1146, 0.1103, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2215, 0.2026, 0.1665, 0.1205, 0.1146, 0.1102, 0.1078, 0.1063]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2452, 0.1925, 0.1665, 0.13, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.2728, 0.1823, 0.1665, 0.126, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3043, 0.1723, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.309, 0.1723, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.363, 0.1693, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4044, 0.1665, 0.1653, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3997, 0.1665, 0.1353, 0.1205, 0.1146, 0.1114, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.3926, 0.1665, 0.1353, 0.1205, 0.1146, 0.1114, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4432, 0.1665, 0.1616, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4523, 0.1665, 0.1616, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4515, 0.1665, 0.1616, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4937, 0.1665, 0.1614, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.5473, 0.1665, 0.1353, 0.1205, 0.1146, 0.1114, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 8, "scores": [0.4043, 0.1665, 0.1353, 0.1205, 0.1146, 0.1114, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a bed.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=armchair, bedroom, blue, ceiling, ceiling fan, chair, couch, doorway, floor, furniture, hassock, living room, room, stool (room probability: 4.0%)\nArea 2: room=garage, objects=apartment, armchair, beam, ceiling, doorway, floor, furniture, hardwood, hardwood floor, lead to, living room, plant, room, white, wood floor (room probability: 0.2%)\nArea 3", "response": "```json\n{\"Index\": 3, \"Reason\": \"Area 3 has the highest room probability and includes objects like 'couch' and 'pillow', which are commonly associated with bedrooms where beds might be located.\"}\n```", "parsed_index": 3, "parsed_ok": true}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 6, "scores": [0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.185, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.185, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1923, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1987, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2036, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2066, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2073, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2073, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1955, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1842, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1842, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.17, 0.1665, 0.1353, 0.1205, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1665, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.162, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1621, 0.1353, 0.1205, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.1744, 0.1549, 0.1353, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "llm", "ep": 0, "env": 0, "type": "intrafloor", "prompt": "You are a navigation assistant. The robot is looking for a bed.\nThe following 3 areas are visible (numbered 1 to 3):\nArea 1: room=living_room, objects=armchair, bedroom, blue, ceiling, ceiling fan, chair, couch, doorway, floor, furniture, hassock, living room, room, stool (room probability: 4.0%)\nArea 2: room=hall, objects=apartment, armchair, bedroom, chair, doorway, floor, lead to, living room, hallway, pillow, room, white (room probability: 0.7%)\nArea 3: room=hall, objects=armchair, art, wall", "response": "```json\n{\"Index\": 1, \"Reason\": \"Area 1 is the only one explicitly mentioned as containing a bedroom, which is the most likely place to find a bed.\"}\n```", "parsed_index": 1, "parsed_ok": true}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2492, 0.173, 0.1353, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "frontier", "ep": 0, "n": 7, "scores": [0.2762, 0.2247, 0.1353, 0.1167, 0.1146, 0.1102, 0.1078]}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 154, "target": "bed", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "BED", "reason": "The object has a visible mattress, bed frame, bedding, and pillows, which are characteristic of a bed.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2973, 0.2782, 0.2509]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2973, 0.2782, 0.2509]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.2973, 0.2782, 0.2509]}
@@ -7727,7 +6632,7 @@
 {"t": "frontier", "ep": 0, "n": 6, "scores": [0.309, 0.1602, 0.1559, 0.1458, 0.1294, 0.1221]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.3571, 0.2107, 0.1699, 0.1602, 0.1559, 0.1294, 0.1221]}
 {"t": "frontier", "ep": 0, "n": 7, "scores": [0.4002, 0.2199, 0.2128, 0.1568, 0.1559, 0.1294, 0.1221]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 251, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 251, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3266, 0.1219, 0.1172]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3266, 0.1219, 0.1172]}
 {"t": "frontier", "ep": 0, "n": 3, "scores": [0.3266, 0.1219, 0.1172]}
@@ -7975,5 +6880,5 @@
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1455, 0.139, 0.1375, 0.1315]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1455, 0.139, 0.1375, 0.1315]}
 {"t": "frontier", "ep": 0, "n": 4, "scores": [0.1455, 0.139, 0.1375, 0.1315]}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 286, "target": "couch", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for two or more people.", "has_bbox": true}
-{"t": "verify_stop", "ep": 0, "env": 0, "step": 29, "target": "chair", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box is a single-seat chair with a backrest and armrests, which aligns with the definition of a dining chair.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 286, "target": "couch", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "Couch", "reason": "The object is a multi-seat upholstered sofa with a continuous cushion and backrest, suitable for seating two or more people.", "has_bbox": true}
+{"t": "verify_stop", "ep": 0, "env": 0, "step": 29, "target": "chair", "source": "live_bbox", "verdict": "ACCEPT", "conf": 0.95, "saw": "dining chair", "reason": "The object in the red box appears to be a single-seat chair, likely a dining chair, based on its structure and placement within the room.", "has_bbox": true}
