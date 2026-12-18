@@ -1,0 +1,120 @@
+{
+  "harness": "/workspace/meta-robots/tracks/t9/runs/run_b/harness",
+  "split": "val_200_t7",
+  "v2_flags": {
+    "V2_VLM_MODEL": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "V2_REJECT_RADIUS_M": "0.75",
+    "V2_MIN_LANDING_AREA_M2": "2.5",
+    "V2_FIX_DP7_DP8": "1",
+    "V2_USE_WAYPOINT_GRAPH": "1",
+    "V2_VERIFY_BEFORE_STOP": "1",
+    "V2_RUN_NAME": "run_b",
+    "V2_VLM_URL": "http://localhost:8000/v1",
+    "V2_RETIRE_PLACES_RAM": "1",
+    "V2_OBJECT_DEDUP_RADIUS_M": "0.85",
+    "V2_LANDING_STAIR_GUARD": "1",
+    "V2_USE_VLM_FOR_LLM": "1"
+  },
+  "metrics": {
+    "success": 0.525,
+    "spl": 0.24295,
+    "distance_to_goal": 4.264344,
+    "num_episodes": 200,
+    "num_successes": 105.0
+  },
+  "v2_telemetry_summary": {
+    "verify_accept": 134,
+    "verify_reject": 5,
+    "fp_masked": 5,
+    "landing_blocked": 335,
+    "landing_allowed": 68,
+    "dp7_calls": 0,
+    "dp7_parse_failed": 0,
+    "dp8_calls": 0,
+    "dp8_parse_failed": 0,
+    "som_calls": 4040
+  },
+  "shards": {
+    "val_200_t7_s0": {
+      "metrics": {
+        "success": 0.66,
+        "num_episodes": 50,
+        "spl": 0.2853,
+        "distance_to_goal": 1.363038867879659
+      },
+      "v2_stats": {
+        "verify_accept": 38,
+        "verify_reject": 2,
+        "fp_masked": 2,
+        "landing_blocked": 7,
+        "landing_allowed": 16,
+        "dp7_calls": 0,
+        "dp7_parse_failed": 0,
+        "dp8_calls": 0,
+        "dp8_parse_failed": 0,
+        "som_calls": 877
+      }
+    },
+    "val_200_t7_s1": {
+      "metrics": {
+        "success": 0.58,
+        "num_episodes": 50,
+        "spl": 0.285,
+        "distance_to_goal": 4.082996999574825
+      },
+      "v2_stats": {
+        "verify_accept": 35,
+        "verify_reject": 1,
+        "fp_masked": 1,
+        "landing_blocked": 116,
+        "landing_allowed": 15,
+        "dp7_calls": 0,
+        "dp7_parse_failed": 0,
+        "dp8_calls": 0,
+        "dp8_parse_failed": 0,
+        "som_calls": 883
+      }
+    },
+    "val_200_t7_s2": {
+      "metrics": {
+        "success": 0.44,
+        "num_episodes": 50,
+        "spl": 0.2227,
+        "distance_to_goal": 5.249499024227261
+      },
+      "v2_stats": {
+        "verify_accept": 33,
+        "verify_reject": 0,
+        "fp_masked": 0,
+        "landing_blocked": 75,
+        "landing_allowed": 6,
+        "dp7_calls": 0,
+        "dp7_parse_failed": 0,
+        "dp8_calls": 0,
+        "dp8_parse_failed": 0,
+        "som_calls": 1128
+      }
+    },
+    "val_200_t7_s3": {
+      "metrics": {
+        "success": 0.42,
+        "num_episodes": 50,
+        "spl": 0.1788,
+        "distance_to_goal": 6.361839201766998
+      },
+      "v2_stats": {
+        "verify_accept": 28,
+        "verify_reject": 2,
+        "fp_masked": 2,
+        "landing_blocked": 137,
+        "landing_allowed": 31,
+        "dp7_calls": 0,
+        "dp7_parse_failed": 0,
+        "dp8_calls": 0,
+        "dp8_parse_failed": 0,
+        "som_calls": 1152
+      }
+    }
+  },
+  "timestamp": "2026-12-18T15:02:40"
+}
